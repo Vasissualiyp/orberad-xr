@@ -1,7 +1,7 @@
 // Swimming inside an expanded sphere. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as S from '../../src/actl_xr/static/grab/swim.js';
+import * as S from '../../src/orberad_xr/static/grab/swim.js';
 
 const near = (a, b, eps = 1e-9, msg) =>
   assert.ok(Math.abs(a - b) <= eps, `${msg || ''} ${a} vs ${b}`);

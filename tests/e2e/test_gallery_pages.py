@@ -8,7 +8,7 @@ import shutil
 from pathlib import Path
 
 import pytest
-from agentctl_core.testing import browser, plugins
+from orberad.testing import browser, plugins
 
 from e2e import xrdesign
 
@@ -21,7 +21,7 @@ OWN = ["switches", "choices", "buttons", "lists", "status", "empty", "help"]
 KIT = """
 from pathlib import Path
 
-from agentctl_core.kernel.contrib import AssetBundle
+from orberad.kernel.contrib import AssetBundle
 
 
 class Plugin:
@@ -56,12 +56,12 @@ export function register(sdk) {
 @pytest.fixture
 def plugin_env(tmp_path):
     tree = plugins.make_tree(tmp_path / "plantkit", "plantkit", body=KIT, requires={"xr": "*"})
-    static = tree / "src" / "actl_plantkit" / "static"
+    static = tree / "src" / "orberad_plantkit" / "static"
     static.mkdir()
     (static / "xr.js").write_text(XR_JS, encoding="utf-8")
     shutil.copy(SAMPLE, static / "samplekind.js")
-    home = plugins.home_with([ROOT, tree], tmp_path / "actl-home")
-    return {"ACTL_HOME": str(home)}
+    home = plugins.home_with([ROOT, tree], tmp_path / "orberad-home")
+    return {"ORBERAD_HOME": str(home)}
 
 
 @pytest.mark.parametrize("role", ["owner", "viewer"])

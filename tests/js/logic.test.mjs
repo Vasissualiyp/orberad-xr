@@ -15,7 +15,7 @@ import {
   autoLiteDue,
   rasterPx,
   hash01,
-} from '../../src/actl_xr/static/kernel/dims.js';
+} from '../../src/orberad_xr/static/kernel/dims.js';
 import {
   place as L_place,
   validPlace,
@@ -31,7 +31,7 @@ import {
   agentTargetable,
   userSpace,
   scaleAbout,
-} from '../../src/actl_xr/static/math/geom.js';
+} from '../../src/orberad_xr/static/math/geom.js';
 import {
   groupRadius,
   crowdScale,
@@ -41,24 +41,24 @@ import {
   graphPlaces,
   drawnModel,
   capSpots,
-} from '../../src/actl_xr/static/fleet/layout.js';
+} from '../../src/orberad_xr/static/fleet/layout.js';
 import {
   sceneModel,
   dropTarget,
   dropAction,
   chooseMode,
-} from '../../src/actl_xr/static/fleet/model.js';
-import { chatSlot, freeChatSlot, planChatOpen } from '../../src/actl_xr/static/ui/places.js';
+} from '../../src/orberad_xr/static/fleet/model.js';
+import { chatSlot, freeChatSlot, planChatOpen } from '../../src/orberad_xr/static/ui/places.js';
 import {
   remoteDragPos,
   pushPull,
   scalePanel,
   stickPanel,
   localOffset,
-} from '../../src/actl_xr/static/input/rules.js';
-import { roomState, WIZARD_INTRO } from '../../src/actl_xr/static/rooms/prompt.js';
-import { inHemisphere } from '../../src/actl_xr/static/fleet/space.js';
-import { qrot } from '../../src/actl_xr/static/math/near.js';
+} from '../../src/orberad_xr/static/input/rules.js';
+import { roomState, WIZARD_INTRO } from '../../src/orberad_xr/static/rooms/prompt.js';
+import { inHemisphere } from '../../src/orberad_xr/static/fleet/space.js';
+import { qrot } from '../../src/orberad_xr/static/math/near.js';
 
 const near = (a, b, eps = 1e-3, msg) =>
   assert.ok(Math.abs(a - b) <= eps, `${msg || ''} ${a} vs ${b}`);
@@ -1270,7 +1270,7 @@ test('the AR / sharpness defaults of RASTER', () => {
 
 test('LAYOUT3D defaults and hash01 matches look.phaseOf', async () => {
   assert.deepEqual(LAYOUT3D, { on: 1, ringZ: 0.45, capDeg: 110, spread: 1, gap: 0.13 });
-  const K = await import('../../src/actl_xr/static/scene/look.js');
+  const K = await import('../../src/orberad_xr/static/scene/look.js');
   for (const id of ['p1', 'g:g1', '', null, 'hello/world']) assert.equal(hash01(id), K.phaseOf(id));
 });
 

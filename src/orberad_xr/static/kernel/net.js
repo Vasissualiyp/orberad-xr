@@ -42,7 +42,7 @@ export async function post(path, body) {
     r = await fetch(path, {
       method: 'POST',
       credentials: 'same-origin',
-      headers: { 'Content-Type': 'application/json', 'x-actl-csrf': csrf },
+      headers: { 'Content-Type': 'application/json', 'x-orberad-csrf': csrf },
       body: JSON.stringify(body ?? {}),
     });
   } catch {

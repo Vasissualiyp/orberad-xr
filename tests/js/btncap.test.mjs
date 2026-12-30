@@ -1,8 +1,8 @@
 // Capture buttons (log only): edges logged with hand, raw index, name guess and the held ms; selects; timer; report.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as C from '../../src/actl_xr/static/ui/btncap.js';
-import { fit } from '../../src/actl_xr/static/ui/audit.js';
+import * as C from '../../src/orberad_xr/static/ui/btncap.js';
+import { fit } from '../../src/orberad_xr/static/ui/audit.js';
 import { measure } from './fitkit.mjs';
 
 test('capStep logs down / up edges per hand with the held ms and a name guess; D-pad on axes too', () => {

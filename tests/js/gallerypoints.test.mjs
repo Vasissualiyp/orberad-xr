@@ -1,12 +1,12 @@
 // The gallery pages and fit cases of other plugins (the points xr.gallery and xr.fit_cases), with the sample kind.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { contribute, reset } from '../../src/actl_xr/static/kernel/points.js';
+import { contribute, reset } from '../../src/orberad_xr/static/kernel/points.js';
 import {
   PAGES,
   galleryPages,
   pluginFitCases,
-} from '../../src/actl_xr/static/debug/gallerypages.js';
+} from '../../src/orberad_xr/static/debug/gallerypages.js';
 import { measure } from './fitkit.mjs';
 import { sample } from './samplekind.mjs';
 

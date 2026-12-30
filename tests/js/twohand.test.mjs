@@ -3,11 +3,11 @@
 // transition (1 -> 2 hands, a rebase, 2 -> 1 hand, the release) is continuous. Pure pipeline mirror of ctl's pinchTick; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as GR from '../../src/actl_xr/static/grab/grab.js';
-import * as XS from '../../src/actl_xr/static/grab/scale.js';
-import * as SP from '../../src/actl_xr/static/grab/spin.js';
-import { rotBegin, rotFollow } from '../../src/actl_xr/static/math/geom.js';
-import { qmul, qrot } from '../../src/actl_xr/static/math/near.js';
+import * as GR from '../../src/orberad_xr/static/grab/grab.js';
+import * as XS from '../../src/orberad_xr/static/grab/scale.js';
+import * as SP from '../../src/orberad_xr/static/grab/spin.js';
+import { rotBegin, rotFollow } from '../../src/orberad_xr/static/math/geom.js';
+import { qmul, qrot } from '../../src/orberad_xr/static/math/near.js';
 
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 const qinv = (q) => [-q[0], -q[1], -q[2], q[3]];

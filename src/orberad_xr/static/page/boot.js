@@ -281,7 +281,7 @@ export function helloSpec(measure) {
     kind: 'hello',
     W,
     H,
-    title: 'hello actl',
+    title: 'hello orberad',
     sections: [{ text: 'trigger changes the colour', role: 'meta', maxLines: 1 }],
     measure,
   }).spec;

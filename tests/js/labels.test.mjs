@@ -1,9 +1,9 @@
 // label policy. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as X from '../../src/actl_xr/static/fleet/labels.js';
-import { labelSet } from '../../src/actl_xr/static/fleet/layout.js';
-import { LIMITS } from '../../src/actl_xr/static/kernel/dims.js';
+import * as X from '../../src/orberad_xr/static/fleet/labels.js';
+import { labelSet } from '../../src/orberad_xr/static/fleet/layout.js';
+import { LIMITS } from '../../src/orberad_xr/static/kernel/dims.js';
 
 const model = {
   groups: [{ id: 'g1' }, { id: 'g2' }, { id: 'g3' }],
@@ -170,7 +170,7 @@ import {
   crowdLabels as CL,
   farFactor as FF,
   LABEL as LB,
-} from '../../src/actl_xr/static/fleet/labels.js';
+} from '../../src/orberad_xr/static/fleet/labels.js';
 const crowd = (n) =>
   Array.from({ length: n }, (_, i) => ({
     id: 'a' + String(i).padStart(2, '0'),

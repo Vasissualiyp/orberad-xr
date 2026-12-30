@@ -1,7 +1,7 @@
 // the design tokens. Pure.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
 
 const cmAt1m = (kind, u) => (((u / 1024) * T.geom(kind).w) / T.geom(kind).dist) * 100;
 

@@ -7,8 +7,8 @@ import stat
 
 import pytest
 
-from actl_xr import shots
-from actl_xr.store import LIMITS, XrError
+from orberad_xr import shots
+from orberad_xr.store import LIMITS, XrError
 from probedata import jpeg, png
 
 

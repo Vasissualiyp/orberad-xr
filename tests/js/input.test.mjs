@@ -1,7 +1,7 @@
 // Headset mode: input/input.js pure state machine, one test per event row plus two-hand and read-only rules.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as I from '../../src/actl_xr/static/input/input.js';
+import * as I from '../../src/orberad_xr/static/input/input.js';
 
 const HEAD = { pos: [0, 1.6, 0], yaw: 0 };
 const ctx = { head: HEAD };

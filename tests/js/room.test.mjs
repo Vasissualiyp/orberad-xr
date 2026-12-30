@@ -1,8 +1,8 @@
 // room transforms, calibration math, drift, strategy and layout resolution.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
-import { yawQuat, yawOf, worldToLocal, localToWorld } from '../../src/actl_xr/static/math/geom.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
+import { yawQuat, yawOf, worldToLocal, localToWorld } from '../../src/orberad_xr/static/math/geom.js';
 import { staggered } from './gen/rooms.mjs';
 
 const approx = (a, b, tol = 1e-6) => assert.ok(Math.abs(a - b) <= tol, `${a} !~ ${b} (tol ${tol})`);

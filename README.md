@@ -1,32 +1,34 @@
-# Headset plugin for agentctl-core
+# Headset plugin for orberad
+
+<img src="docs/orberad.svg" align="right" width="72" alt="The logo of Orberad">
 
 Shows your fleet of coding agents as a WebXR space: groups as spheres, agents inside them, chats and rooms around you.
 You point at an agent to open its chat, grab and throw the spheres, and answer what needs you, with the headset on.
 
-It is a plugin of agentctl-core: it adds the page `/x/xr/` (also "Headset" under More) and the command
-`actl xr`.
+It is a plugin of orberad: it adds the page `/x/xr/` (also "Headset" under More) and the command
+`orberad xr`.
 
 ## What you need
 
-- agentctl-core with interface 1.13 or newer, tmux and Python 3.11 or newer on the server. Tested with interface 1.15
-  (agentctl-core commit 6222f78).
+- orberad with interface 1.13 or newer, tmux and Python 3.11 or newer on the server. Tested with interface 1.15
+  (orberad commit 6222f78).
 - In the headset: a browser with WebXR (`immersive-ar` or `immersive-vr`) and WebGL2.
 - **HTTPS.** Browsers offer WebXR only to a secure page: `https://`, or `http://localhost` on the server's own machine.
-  agentctl-core's `docs/deploy/README.md` shows the ways to reach your server that way.
+  orberad's `docs/deploy/README.md` shows the ways to reach your server that way.
 
 Without a headset you can use the desktop preview (below).
 
 ## Install
 
 ```
-actl plugin add ./actl-xr
-actl web restart
+orberad plugin add ./orberad-xr
+orberad web restart
 ```
 
 `add` takes a directory (a clone of this repository, linked) or a git address; it shows what the plugin declares and
-asks before it adds anything. If no web server runs yet, start one with `actl web serve` instead of `restart`.
+asks before it adds anything. If no web server runs yet, start one with `orberad web serve` instead of `restart`.
 
-Then open your server in the headset's browser, pair it (`actl web pair` on the server prints the code) and go to
+Then open your server in the headset's browser, pair it (`orberad web pair` on the server prints the code) and go to
 **More > Headset**, or to `/x/xr/`. Press Enter AR or Enter VR.
 
 ## The desktop preview
@@ -35,7 +37,7 @@ The same view in a desktop browser: "Desktop preview" on the start page, or `/x/
 fleet, without any agent:
 
 ```
-actl web serve --fixture
+orberad web serve --fixture
 ```
 
 The mouse is the ray: click is the trigger, right-drag the grip, the wheel scrolls (with Shift as if the trigger were
@@ -81,26 +83,26 @@ screenshots. Only the owner can send them; they are kept in the plugin's state d
 back. Read them on the machine that runs the server:
 
 ```
-actl xr ls
-actl xr show ID
-actl xr rooms
-actl xr room ID
-actl xr probes -n 5
-actl xr movesets -n 5
-actl xr moveset ID_OR_NAME --raw
-actl xr shots -n 5
-actl xr shot last
-actl xr shot last -o shot.jpg
+orberad xr ls
+orberad xr show ID
+orberad xr rooms
+orberad xr room ID
+orberad xr probes -n 5
+orberad xr movesets -n 5
+orberad xr moveset ID_OR_NAME --raw
+orberad xr shots -n 5
+orberad xr shot last
+orberad xr shot last -o shot.jpg
 ```
 
-`actl xr` alone lists the layouts; `--json` works with each. `shot` takes an id, a name or `last`, and writes a
+`orberad xr` alone lists the layouts; `--json` works with each. `shot` takes an id, a name or `last`, and writes a
 picture only with `-o`.
 
 ## Privacy and security
 
 The plugin reaches no network and runs no program; it keeps its files in its own state directory. It asks the browser
 for the immersive session, and nothing else: the microphone or the camera only when another plugin's headset page needs
-them. Answering a permission prompt or ending an agent goes through the confirm panel to agentctl-core's own routes.
+them. Answering a permission prompt or ending an agent goes through the confirm panel to orberad's own routes.
 
 ## Limits
 
@@ -112,19 +114,19 @@ More in [docs/behaviour.md](docs/behaviour.md).
 
 ## Development
 
-The tests need agentctl-core of interface 1.14 or newer, installed with its `[dev]` extra in the active environment:
+The tests need orberad of interface 1.14 or newer, installed with its `[dev]` extra in the active environment:
 
 ```
 python -m pytest
 python -m pytest -m "not e2e"
 node --test tests/js/*.test.mjs
-ACTL_CORE=/path/to/agentctl-core scripts/check full
+ORBERAD_CORE=/path/to/orberad scripts/check full
 ```
 
 The first runs everything, browser tests included (those alone take about an hour and three quarters); the second leaves
 the browser out; the third tests the browser code alone. `scripts/check` also runs the linters: ruff from the environment, eslint and prettier from the
-`node_modules` of the checkout named by `ACTL_CORE`. The browser tests need the Playwright browsers of `nix develop` in
-agentctl-core; without them they are skipped. On a shared machine run one node or browser run at a time.
+`node_modules` of the checkout named by `ORBERAD_CORE`. The browser tests need the Playwright browsers of `nix develop` in
+orberad; without them they are skipped. On a shared machine run one node or browser run at a time.
 
 `XR_GOLDENS=1` compares panel pictures with a local baseline in `tests/e2e/golden/` (text is drawn with the machine's
 fonts, so none is committed). `python -m e2e.shots_xr OUTDIR`, run from `tests/`, writes screenshots of the preview to
@@ -143,7 +145,7 @@ The page `/x/xr/` has the surface `xr.page`. Core imports the bundles of other p
 `register(sdk)` before the points are frozen:
 
 ```python
-from agentctl_core.kernel.contrib import AssetBundle
+from orberad.kernel.contrib import AssetBundle
 
 api.points.contribute("core.assets", AssetBundle("my-plugin", str(STATIC), entries=("xr.js",), surface="xr.page",
                                                  permissions=()))  # e.g. ("microphone",) for a recorder
@@ -263,7 +265,7 @@ api.registerPanel(card, 'plant-card');
 ```
 
 A section is an object with one of `text`, `buttons`, `list`, `cards`, `field`, `slider`, `empty` or `more`; the widget
-gallery (`/x/xr/?gallery=1`) shows them, `src/actl_xr/static/debug/gallery.js` has their fields.
+gallery (`/x/xr/?gallery=1`) shows them, `src/orberad_xr/static/debug/gallery.js` has their fields.
 
 #### `xr.modes` (key `id`)
 
@@ -342,7 +344,7 @@ A check of the start page or Debug > Tools whose answer goes with the probe repo
 ### Server points
 
 ```python
-from actl_xr.points import RoomKind, SessionField, TuningRange
+from orberad_xr.points import RoomKind, SessionField, TuningRange
 
 api.points.contribute("xr.room_kinds", RoomKind("my-plugin", "plant", check_ext=check, max_bytes=2048))
 api.points.contribute("xr.tuning", TuningRange("my-plugin", "plants.leafCm", 1, 20))
@@ -391,4 +393,4 @@ The bus event is `xr.changed` `{"kind", "id", "rev", "device"}` (in browsers `x.
 ## Licence
 
 AGPL-3.0-or-later, see [LICENSE](LICENSE). The page draws with three.js r170 (MIT), kept unchanged in
-`src/actl_xr/static/vendor/`; vendored files keep their own licence, see [THIRD_PARTY.md](THIRD_PARTY.md).
+`src/orberad_xr/static/vendor/`; vendored files keep their own licence, see [THIRD_PARTY.md](THIRD_PARTY.md).

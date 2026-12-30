@@ -6,9 +6,9 @@ server stores. `XR_DESIGN_OUT=DIR` writes every page's canvas there (look at the
 import os
 
 import pytest
-from agentctl_core.kernel.paths import Paths
+from orberad.kernel.paths import Paths
 
-from actl_xr import movesets, shots
+from orberad_xr import movesets, shots
 from e2e import xrdesign
 from e2e.xrapp import debug_family, enter_live, on_tab, open_preview, press
 

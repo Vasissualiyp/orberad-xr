@@ -2,7 +2,7 @@
 // and the camera near plane lets an agent a few centimetres from the eye be drawn
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as bill from '../../src/actl_xr/static/math/bill.js';
+import * as bill from '../../src/orberad_xr/static/math/bill.js';
 
 const R = 0.14,
   c = [0, 1.6, -0.5];

@@ -2,7 +2,7 @@
 // same functions to a real core.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { api } from '../../src/actl_xr/static/kernel/net.js';
+import { api } from '../../src/orberad_xr/static/kernel/net.js';
 
 function server(replies) {
   const posts = [];

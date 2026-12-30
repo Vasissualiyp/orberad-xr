@@ -6,7 +6,7 @@ import json
 import re
 
 import pytest
-from agentctl_core.testing import web
+from orberad.testing import web
 from playwright.sync_api import expect
 
 from e2e import xrtime

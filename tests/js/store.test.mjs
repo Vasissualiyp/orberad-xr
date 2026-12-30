@@ -1,7 +1,7 @@
 // Headset mode: the pure client store (fleet deltas, groups, layout ops, replay, panels).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as S from '../../src/actl_xr/static/fleet/store.js';
+import * as S from '../../src/orberad_xr/static/fleet/store.js';
 
 const card = (host, key, over = {}) => ({ host, key, state: 'working', ...over });
 const place = (x = 0, y = 1, z = -1) => ({

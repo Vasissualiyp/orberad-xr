@@ -2,8 +2,8 @@
 // head and the target (grab/arc.js, a wrapper: grab/alyx.js itself keeps the plain rule). No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as A from '../../src/actl_xr/static/grab/alyx.js';
-import * as R from '../../src/actl_xr/static/grab/arc.js';
+import * as A from '../../src/orberad_xr/static/grab/alyx.js';
+import * as R from '../../src/orberad_xr/static/grab/arc.js';
 
 const HEAD = [0, 1.6, 0];
 const D2R = Math.PI / 180;

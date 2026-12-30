@@ -1,7 +1,7 @@
 """The room's panels and the sample kind, walked through in an emulated session, with pictures."""
 
 import pytest
-from agentctl_core.testing import web
+from orberad.testing import web
 from playwright.sync_api import expect
 
 from e2e.roomkit import (  # noqa: F401  (the fixtures are used by name)

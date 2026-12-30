@@ -1,7 +1,7 @@
 // haptic diagnostics: facts per source, every method tried with its exact outcome, nothing silent.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as H from '../../src/actl_xr/static/input/hapdiag.js';
+import * as H from '../../src/orberad_xr/static/input/hapdiag.js';
 
 const wait = (r) => r(); // no real waiting
 const mkSrc = (hand, gp) => ({ handedness: hand, profiles: ['oculus-touch-v3'], gamepad: gp });

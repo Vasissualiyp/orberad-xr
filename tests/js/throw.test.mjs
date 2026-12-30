@@ -3,9 +3,9 @@
 // No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as P from '../../src/actl_xr/static/fleet/phys.js';
-import * as T from '../../src/actl_xr/static/grab/throw.js';
-import { localToWorld, worldToLocal } from '../../src/actl_xr/static/math/geom.js';
+import * as P from '../../src/orberad_xr/static/fleet/phys.js';
+import * as T from '../../src/orberad_xr/static/grab/throw.js';
+import { localToWorld, worldToLocal } from '../../src/orberad_xr/static/math/geom.js';
 
 const EYE = [0, 1.6, 0];
 const D2R = Math.PI / 180;

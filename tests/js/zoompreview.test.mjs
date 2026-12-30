@@ -1,7 +1,7 @@
 // previewSlices (the GPU preview of a zoom gesture) matches today's showTiles numbers at r = 1 and scales as written.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { previewSlices, ZOOMC } from '../../src/actl_xr/static/ui/zoom.js';
+import { previewSlices, ZOOMC } from '../../src/orberad_xr/static/ui/zoom.js';
 
 const TILE = 512;
 const H = 1000,

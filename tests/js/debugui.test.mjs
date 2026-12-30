@@ -10,20 +10,20 @@ import {
   DEBUG_TABS,
   DEBUG_KIND,
   DEBUG_ALIAS,
-} from '../../src/actl_xr/static/menu/debug.js';
-import { tuneSubs, tuneSpec, topicsPage } from '../../src/actl_xr/static/menu/tuning.js';
-import { SHOTS_CFG, setsSpec } from '../../src/actl_xr/static/menu/movesets.js';
-import { PAGES, KEYS, TUNE } from '../../src/actl_xr/static/tuning/tune.js';
-import { layout } from '../../src/actl_xr/static/ui/ui.js';
+} from '../../src/orberad_xr/static/menu/debug.js';
+import { tuneSubs, tuneSpec, topicsPage } from '../../src/orberad_xr/static/menu/tuning.js';
+import { SHOTS_CFG, setsSpec } from '../../src/orberad_xr/static/menu/movesets.js';
+import { PAGES, KEYS, TUNE } from '../../src/orberad_xr/static/tuning/tune.js';
+import { layout } from '../../src/orberad_xr/static/ui/ui.js';
 import {
   labelPair,
   labelProblems,
   fit,
   paintOrder,
   PANEL_BG,
-} from '../../src/actl_xr/static/ui/audit.js';
-import * as SP from '../../src/actl_xr/static/ui/spawn.js';
-import * as D from '../../src/actl_xr/static/debug/tools.js';
+} from '../../src/orberad_xr/static/ui/audit.js';
+import * as SP from '../../src/orberad_xr/static/ui/spawn.js';
+import * as D from '../../src/orberad_xr/static/debug/tools.js';
 import { measure } from './fitkit.mjs';
 
 const H = Math.round((1024 * 0.8) / 1.0);

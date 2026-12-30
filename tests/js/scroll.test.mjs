@@ -1,7 +1,7 @@
 // kinetic chat scrolling. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as K from '../../src/actl_xr/static/input/scroll.js';
+import * as K from '../../src/orberad_xr/static/input/scroll.js';
 
 const run = (st, secs, input = {}, hz = 90) => {
   let s = st;

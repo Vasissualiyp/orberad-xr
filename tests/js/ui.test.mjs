@@ -1,8 +1,8 @@
 // the component layer, on synthetic pages (glyph-table measure, no browser).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { audit as UI_audit, problemCode, fit } from '../../src/actl_xr/static/ui/audit.js';
-import { layout, page, perPage } from '../../src/actl_xr/static/ui/ui.js';
+import { audit as UI_audit, problemCode, fit } from '../../src/orberad_xr/static/ui/audit.js';
+import { layout, page, perPage } from '../../src/orberad_xr/static/ui/ui.js';
 import {
   toggle,
   pager,
@@ -34,18 +34,18 @@ import {
   toastSpec,
   armBtn,
   busyBtn,
-} from '../../src/actl_xr/static/ui/widgets.js';
-import { row as UI_row } from '../../src/actl_xr/static/ui/place.js';
-import { buttonOps } from '../../src/actl_xr/static/ui/ops.js';
-import { withZoom } from '../../src/actl_xr/static/ui/zoom.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
+} from '../../src/orberad_xr/static/ui/widgets.js';
+import { row as UI_row } from '../../src/orberad_xr/static/ui/place.js';
+import { buttonOps } from '../../src/orberad_xr/static/ui/ops.js';
+import { withZoom } from '../../src/orberad_xr/static/ui/zoom.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
 import { measure, LONG } from './fitkit.mjs';
 
 const H = Math.round((1024 * 0.78) / 0.8);
 const base = (o = {}) => ({
   kind: 'menu',
   H,
-  title: 'actl headset',
+  title: 'orberad headset',
   sub: 'ray · lite',
   measure,
   ...o,
@@ -653,7 +653,7 @@ test('cells square: n equal squares fill the row, a short last row keeps the sam
 });
 
 // ===== the widget catalogue ==================================================================================================
-import { BTN } from '../../src/actl_xr/static/ui/icons.js';
+import { BTN } from '../../src/orberad_xr/static/ui/icons.js';
 const uxm = measure;
 const pg = (sections, o = {}) => page({ kind: 'menu', title: 'T', sections, measure: uxm, ...o });
 const byId = (r, id) => r.spec.buttons.find((b) => b.id === id);

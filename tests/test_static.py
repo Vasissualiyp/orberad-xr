@@ -4,7 +4,7 @@ import hashlib
 import re
 from pathlib import Path
 
-STATIC = Path(__file__).resolve().parents[1] / "src" / "actl_xr" / "static"
+STATIC = Path(__file__).resolve().parents[1] / "src" / "orberad_xr" / "static"
 THREE_SHA256 = "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7"
 IMPORT = re.compile(r"""(?:\bfrom\s*|\bimport\s*\(?\s*)['"]([^'"]+)['"]""")
 

@@ -1,13 +1,13 @@
 // the hover tag (ui/tag.js): orb badge, name, state pill in the state's colour, title; worst cases audit clean at every zoom.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as G from '../../src/actl_xr/static/ui/tag.js';
-import { tagSpec, TAG } from '../../src/actl_xr/static/ui/tag.js';
-import { FIT_CASES } from '../../src/actl_xr/static/scene/scene.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
-import { withZoom, zW, zH } from '../../src/actl_xr/static/ui/zoom.js';
-import { layout } from '../../src/actl_xr/static/ui/ui.js';
-import { stateTone } from '../../src/actl_xr/static/ui/text.js';
+import * as G from '../../src/orberad_xr/static/ui/tag.js';
+import { tagSpec, TAG } from '../../src/orberad_xr/static/ui/tag.js';
+import { FIT_CASES } from '../../src/orberad_xr/static/scene/scene.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
+import { withZoom, zW, zH } from '../../src/orberad_xr/static/ui/zoom.js';
+import { layout } from '../../src/orberad_xr/static/ui/ui.js';
+import { stateTone } from '../../src/orberad_xr/static/ui/text.js';
 import { measure, checkCase } from './fitkit.mjs';
 
 const lay = (a, zoom = 1) =>

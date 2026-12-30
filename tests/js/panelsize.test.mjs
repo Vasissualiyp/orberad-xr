@@ -1,8 +1,8 @@
 // every panel takes the two-grip resize. Pure rules + a registry test that fails when a panel is added without one.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as Z from '../../src/actl_xr/static/ui/panelsize.js';
-import * as S from '../../src/actl_xr/static/grab/scale.js';
+import * as Z from '../../src/orberad_xr/static/ui/panelsize.js';
+import * as S from '../../src/orberad_xr/static/grab/scale.js';
 import { groups, groupSource } from './groups.mjs';
 
 // the panel sizes' own module is left out of the scan

@@ -3,12 +3,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import * as V from '../../src/actl_xr/static/fleet/view.js';
-import * as S from '../../src/actl_xr/static/fleet/store.js';
-import { graphPlaces } from '../../src/actl_xr/static/fleet/layout.js';
-import { sceneModel } from '../../src/actl_xr/static/fleet/model.js';
-import { cardText, promptView, turnLines } from '../../src/actl_xr/static/ui/text.js';
-import { xterm } from '../../src/actl_xr/static/kernel/colour.js';
+import * as V from '../../src/orberad_xr/static/fleet/view.js';
+import * as S from '../../src/orberad_xr/static/fleet/store.js';
+import { graphPlaces } from '../../src/orberad_xr/static/fleet/layout.js';
+import { sceneModel } from '../../src/orberad_xr/static/fleet/model.js';
+import { cardText, promptView, turnLines } from '../../src/orberad_xr/static/ui/text.js';
+import { xterm } from '../../src/orberad_xr/static/kernel/colour.js';
 
 const core = () =>
   JSON.parse(readFileSync(new URL('./fixtures/core/shapes.json', import.meta.url), 'utf8'));

@@ -6,13 +6,13 @@ import subprocess
 from pathlib import Path
 
 import pytest
-from agentctl_core.kernel.errors import PointError
-from agentctl_core.kernel.store import JsonStore
-from agentctl_core.testing import plugins
-from agentctl_core.testing.web import pair
+from orberad.kernel.errors import PointError
+from orberad.kernel.store import JsonStore
+from orberad.testing import plugins
+from orberad.testing.web import pair
 
-from actl_xr import points, settings, tuning
-from actl_xr.store import XrError
+from orberad_xr import points, settings, tuning
+from orberad_xr.store import XrError
 
 TREE = Path(__file__).resolve().parents[1]
 BASE = "/api/x/xr"
@@ -26,7 +26,7 @@ def js(tmp_path):
 
 @pytest.fixture
 def server(tmp_path):
-    with plugins.fixture_server(TREE, home=tmp_path / "actl-home") as running:
+    with plugins.fixture_server(TREE, home=tmp_path / "orberad-home") as running:
         yield running
 
 
@@ -35,7 +35,7 @@ def save(js, rev, values, device="device-aaaa", adapters=None):
 
 
 def test_the_server_and_the_browser_name_the_same_keys_and_ranges():
-    table = (TREE / "src/actl_xr/static/tuning/tune.js").as_uri()
+    table = (TREE / "src/orberad_xr/static/tuning/tune.js").as_uri()
     script = (
         f"const T = await import({json.dumps(table)});"
         "console.log(JSON.stringify(T.KEYS.map((k) => [k, T.TUNE[k].min, T.TUNE[k].max])))"

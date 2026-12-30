@@ -1,7 +1,7 @@
 // steadyPoint: when a press of the trigger marks a point. Its numbers, each from both sides.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ROOM, steadyPoint } from '../../src/actl_xr/static/rooms/math.js';
+import { ROOM, steadyPoint } from '../../src/orberad_xr/static/rooms/math.js';
 
 const PRESS = 2000;
 // one sample every 10 ms from `from` to `to`; at(t) gives its place

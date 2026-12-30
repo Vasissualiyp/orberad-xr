@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as zo from '../../src/actl_xr/static/scene/zorder.js';
+import * as zo from '../../src/orberad_xr/static/scene/zorder.js';
 
 test('the fleet glass sits after every depth-writing panel and layer part (renderOrder 5-6) and before the always-on-top items', () => {
   for (const k of Object.values(zo.FLEET)) assert.ok(k > 6 && k < 100);

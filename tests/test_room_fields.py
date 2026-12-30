@@ -2,8 +2,8 @@
 
 import pytest
 
-from actl_xr import layouts, roomfields, rooms, tuning
-from actl_xr.store import LIMITS, XrError
+from orberad_xr import layouts, roomfields, rooms, tuning
+from orberad_xr.store import LIMITS, XrError
 from roomdata import (
     STAMP,
     aligned,

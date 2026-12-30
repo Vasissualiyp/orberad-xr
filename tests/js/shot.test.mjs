@@ -1,7 +1,7 @@
 // the pure parts of the headset screenshots (shot.js)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as S from '../../src/actl_xr/static/scene/shot.js';
+import * as S from '../../src/orberad_xr/static/scene/shot.js';
 
 // column-major projection with P[0] = 2n/(r-l), P[5] = 2n/(t-b)
 const proj = (a, f = 1) => {
@@ -141,7 +141,7 @@ test('the log panels are hidden for a picture', () => {
 });
 
 test('cardSub and thumbSrc: the card line without the name, the picture already in memory as a data URL', async () => {
-  const S = await import('../../src/actl_xr/static/scene/shot.js');
+  const S = await import('../../src/orberad_xr/static/scene/shot.js');
   const m = { b64: 'AAAA', w: 1280, h: 720, bytes: 412 * 1024, meta: { aim: 'alyx' } };
   assert.equal(S.cardSub(m), '1280x720 · 412 KB · alyx');
   assert.equal(S.cardSub({ ...m, tooBig: true, meta: {} }), '1280x720 · 412 KB (large)');

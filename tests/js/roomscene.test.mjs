@@ -1,8 +1,8 @@
 // Headset mode: the room geometry builders return plain vertex arrays; node:test, no WebGL.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { BUILD } from '../../src/actl_xr/static/rooms/shapes.js';
-import { createRoomLayer } from '../../src/actl_xr/static/rooms/layer.js';
+import { BUILD } from '../../src/orberad_xr/static/rooms/shapes.js';
+import { createRoomLayer } from '../../src/orberad_xr/static/rooms/layer.js';
 
 const near = (a, b, eps = 1e-6, msg = '') =>
   assert.ok(Math.abs(a - b) <= eps, `${msg} ${a} vs ${b}`);

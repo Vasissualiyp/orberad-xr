@@ -4,10 +4,10 @@
 // tilt prior learned by an earlier full alignment, and the conditioning of the pair.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
-import { step } from '../../src/actl_xr/static/rooms/wiz.js';
-import { initial } from '../../src/actl_xr/static/rooms/wizsolve.js';
-import { yawQuat } from '../../src/actl_xr/static/math/geom.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
+import { step } from '../../src/orberad_xr/static/rooms/wiz.js';
+import { initial } from '../../src/orberad_xr/static/rooms/wizsolve.js';
+import { yawQuat } from '../../src/orberad_xr/static/math/geom.js';
 import { weakRoom, wideRoom } from './gen/rooms.mjs';
 
 // a badly conditioned room (points 3 and 4 far from the first pair) and a well conditioned one

@@ -1,8 +1,8 @@
 // Gravity-glove targeting (cone + hysteresis), the carry, and the flick classifier on synthetic traces. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as G from '../../src/actl_xr/static/grab/gravity.js';
-import * as A from '../../src/actl_xr/static/grab/alyx.js';
+import * as G from '../../src/orberad_xr/static/grab/gravity.js';
+import * as A from '../../src/orberad_xr/static/grab/alyx.js';
 
 const ray = (dir, origin = [0, 1.3, 0]) => ({ origin, dir });
 const deg = (d) => (d * Math.PI) / 180;

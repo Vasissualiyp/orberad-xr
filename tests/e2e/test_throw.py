@@ -6,7 +6,7 @@ import math
 import re
 
 import pytest
-from agentctl_core.testing import plugins, web
+from orberad.testing import plugins, web
 
 from e2e import xrtime
 from e2e.conftest import ROOT
@@ -259,7 +259,7 @@ def hand_throw(app, force):
 @pytest.fixture
 def second_app(tmp_path, open_page):
     """Another server with its own home, so that nothing of one throw is in the next."""
-    env = {"ACTL_HOME": str(plugins.home_with(ROOT, tmp_path / "actl-home-2"))}
+    env = {"ORBERAD_HOME": str(plugins.home_with(ROOT, tmp_path / "orberad-home-2"))}
     with web.ServerProcess("--fixture", "--seed", "0", env=env) as running:
         page = open_page(
             running,

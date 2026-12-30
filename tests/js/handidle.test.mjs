@@ -1,8 +1,8 @@
 // the busy-hand rule (pure) and the slider drag controller.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { handIdle, busyHoverOk } from '../../src/actl_xr/static/input/rules.js';
-import { createSlides } from '../../src/actl_xr/static/ui/slide.js';
+import { handIdle, busyHoverOk } from '../../src/orberad_xr/static/input/rules.js';
+import { createSlides } from '../../src/orberad_xr/static/ui/slide.js';
 
 test('handIdle: an empty hand is idle, any hold makes only that hand busy', () => {
   assert.equal(handIdle('left', {}), true);

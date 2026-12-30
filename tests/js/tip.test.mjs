@@ -1,8 +1,8 @@
 // Tip targeting. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as NN from '../../src/actl_xr/static/math/near.js';
-import * as T from '../../src/actl_xr/static/grab/tip.js';
+import * as NN from '../../src/orberad_xr/static/math/near.js';
+import * as T from '../../src/orberad_xr/static/grab/tip.js';
 
 const near = (a, b, eps = 1e-9) => assert.ok(Math.abs(a - b) <= eps, `${a} vs ${b}`);
 

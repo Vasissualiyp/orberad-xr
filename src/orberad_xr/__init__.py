@@ -1,11 +1,11 @@
-"""Headset mode: the fleet as a WebXR space. Loaded by agentctl-core as a plugin."""
+"""Headset mode: the fleet as a WebXR space. Loaded by orberad as a plugin."""
 
 from __future__ import annotations
 
 from pathlib import Path
 from typing import Any
 
-from agentctl_core.kernel.contrib import (
+from orberad.kernel.contrib import (
     AssetBundle,
     CliCommand,
     RateCategory,
@@ -13,7 +13,7 @@ from agentctl_core.kernel.contrib import (
     SseEvent,
 )
 
-from actl_xr import page, points, routes, settings, store
+from orberad_xr import page, points, routes, settings, store
 
 STATIC = Path(__file__).resolve().parent / "static"
 
@@ -70,7 +70,7 @@ class Contributor:
             CliCommand(
                 "xr",
                 "headset mode: saved layouts, rooms, probe reports, movesets and screenshots",
-                "actl_xr.cli:Command",
+                "orberad_xr.cli:Command",
             ),
         )
         api.points.contribute("core.assets", asset_bundle())

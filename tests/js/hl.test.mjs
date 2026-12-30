@@ -1,7 +1,7 @@
 // three highlight levels. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as H from '../../src/actl_xr/static/scene/hl.js';
+import * as H from '../../src/orberad_xr/static/scene/hl.js';
 
 const callbacks = {
   gidOfAgent: (id) => ({ a: 'g1', b: 'g1', c: 'g2' })[id] || null,

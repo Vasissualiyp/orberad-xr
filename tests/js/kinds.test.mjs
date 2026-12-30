@@ -1,8 +1,8 @@
 // the room-object kind registry and host.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as K from '../../src/actl_xr/static/kinds/kinds.js';
-import * as points from '../../src/actl_xr/static/kernel/points.js';
+import * as K from '../../src/orberad_xr/static/kinds/kinds.js';
+import * as points from '../../src/orberad_xr/static/kernel/points.js';
 import { sample } from './samplekind.mjs';
 
 const SHIPPED = JSON.parse(JSON.stringify(K.KINDS)); // before any test clears the registry

@@ -5,8 +5,8 @@ from __future__ import annotations
 import math
 import re
 
-from actl_xr.layouts import POS_MAX
-from actl_xr.store import LIMITS, XrError, _num, _rounded
+from orberad_xr.layouts import POS_MAX
+from orberad_xr.store import LIMITS, XrError, _num, _rounded
 
 OBJ_ID_RE = re.compile(r"^o-[0-9a-f]{6}$")
 ANCHOR_ID_RE = re.compile(r"^a-[0-9a-f]{6}$")

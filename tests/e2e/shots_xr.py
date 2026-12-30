@@ -8,10 +8,10 @@ import sys
 import tempfile
 from pathlib import Path
 
-from agentctl_core.auth.pairing import Pairing
-from agentctl_core.kernel.paths import Paths
-from agentctl_core.testing import plugins, web
-from agentctl_core.web.cmd import new_pairing
+from orberad.auth.pairing import Pairing
+from orberad.kernel.paths import Paths
+from orberad.testing import plugins, web
+from orberad.web.cmd import new_pairing
 from playwright.sync_api import sync_playwright
 
 from e2e.conftest import ROOT, WEBGL_ARGS
@@ -130,8 +130,8 @@ def space_shots(open_preview, out):
 def main(out, *extra):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    home = plugins.home_with(ROOT, Path(tempfile.mkdtemp(prefix="xr-shots-")) / "actl-home")
-    env = {"ACTL_HOME": str(home)}
+    home = plugins.home_with(ROOT, Path(tempfile.mkdtemp(prefix="xr-shots-")) / "orberad-home")
+    env = {"ORBERAD_HOME": str(home)}
     with (
         web.ServerProcess("--fixture", "--seed", "0", env=env) as server,
         sync_playwright() as driver,

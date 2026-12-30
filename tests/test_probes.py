@@ -5,8 +5,8 @@ import stat
 
 import pytest
 
-from actl_xr import probes
-from actl_xr.store import LIMITS, XrError
+from orberad_xr import probes
+from orberad_xr.store import LIMITS, XrError
 from probedata import report, rooms_block
 
 

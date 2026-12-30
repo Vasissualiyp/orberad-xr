@@ -7,13 +7,13 @@ import {
   chatSpec,
   confirmSpec,
   newGroupSpec,
-} from '../../src/actl_xr/static/chat/page.js';
-import { FIT_CASES, ID_TABLE } from '../../src/actl_xr/static/chat/confirm.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
-import { audit as UI_audit } from '../../src/actl_xr/static/ui/audit.js';
-import { layout } from '../../src/actl_xr/static/ui/ui.js';
-import { fitLabel } from '../../src/actl_xr/static/ui/widgets.js';
-import { withZoom } from '../../src/actl_xr/static/ui/zoom.js';
+} from '../../src/orberad_xr/static/chat/page.js';
+import { FIT_CASES, ID_TABLE } from '../../src/orberad_xr/static/chat/confirm.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
+import { audit as UI_audit } from '../../src/orberad_xr/static/ui/audit.js';
+import { layout } from '../../src/orberad_xr/static/ui/ui.js';
+import { fitLabel } from '../../src/orberad_xr/static/ui/widgets.js';
+import { withZoom } from '../../src/orberad_xr/static/ui/zoom.js';
 import { measure, LONG, checkCase } from './fitkit.mjs';
 
 const base = {

@@ -3,19 +3,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { measure } from './fitkit.mjs';
-import { fit } from '../../src/actl_xr/static/ui/audit.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
-import * as Q from '../../src/actl_xr/static/kernel/quality.js';
-import { roomPageSpec, roomHelpSpec } from '../../src/actl_xr/static/rooms/menuroom.js';
-import { pointsPageSpec } from '../../src/actl_xr/static/rooms/menuwiz.js';
-import { presetsPageSpec, handPageSpec } from '../../src/actl_xr/static/rooms/menupoints.js';
+import { fit } from '../../src/orberad_xr/static/ui/audit.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
+import * as Q from '../../src/orberad_xr/static/kernel/quality.js';
+import { roomPageSpec, roomHelpSpec } from '../../src/orberad_xr/static/rooms/menuroom.js';
+import { pointsPageSpec } from '../../src/orberad_xr/static/rooms/menuwiz.js';
+import { presetsPageSpec, handPageSpec } from '../../src/orberad_xr/static/rooms/menupoints.js';
 import {
   objectsPageSpec,
   testPageSpec,
   noRoomSpec,
   RESTARTS,
-} from '../../src/actl_xr/static/rooms/menuobjects.js';
-import * as A from '../../src/actl_xr/static/rooms/approx.js';
+} from '../../src/orberad_xr/static/rooms/menuobjects.js';
+import * as A from '../../src/orberad_xr/static/rooms/approx.js';
 
 const ROOM = {
   name: 'Room A',

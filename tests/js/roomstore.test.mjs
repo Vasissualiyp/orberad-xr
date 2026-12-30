@@ -1,7 +1,7 @@
 // room state ops, replay, payload and ids.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as S from '../../src/actl_xr/static/rooms/store.js';
+import * as S from '../../src/orberad_xr/static/rooms/store.js';
 
 const baseRoom = () => ({
   id: 'r-0a1b2c3d',

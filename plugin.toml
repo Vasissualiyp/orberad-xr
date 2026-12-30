@@ -20,4 +20,4 @@ commands = []
 services = []
 
 [entry]
-python = "actl_xr:contributor"
+python = "orberad_xr:contributor"

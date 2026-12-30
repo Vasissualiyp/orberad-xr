@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import * as T from '../../src/actl_xr/static/ui/text.js';
+import * as T from '../../src/orberad_xr/static/ui/text.js';
 
 const measure = (s) => String(s).length * 14;
 const SYMBOLS = {
@@ -376,7 +376,7 @@ import path from 'node:path';
 const fixed = (t, s) => String(t).length * s * 0.5; // 0.5 em per char: exact arithmetic
 
 test('fitLine: fits unchanged; shrinks in 2-unit steps to min; then cuts with an ellipsis', async () => {
-  const X = await import('../../src/actl_xr/static/ui/text.js');
+  const X = await import('../../src/orberad_xr/static/ui/text.js');
   assert.deepEqual(X.fitLine('hello', { maxW: 100, size: 30, measure: fixed }), {
     text: 'hello',
     size: 30,
@@ -411,7 +411,7 @@ test('fitLine: fits unchanged; shrinks in 2-unit steps to min; then cuts with an
 });
 
 test('fitLine: middle mode keeps both ends; empty text, newlines, a box narrower than the ellipsis, surrogate pairs', async () => {
-  const X = await import('../../src/actl_xr/static/ui/text.js');
+  const X = await import('../../src/orberad_xr/static/ui/text.js');
   const p = X.fitLine('/home/user/projects/deep/file.txt', {
     maxW: 160,
     size: 20,
@@ -441,7 +441,7 @@ test('fitLine: middle mode keeps both ends; empty text, newlines, a box narrower
 });
 
 test('fitBlock: wraps; maxLines / h shrink first, then cut with an ellipsis on the last line', async () => {
-  const X = await import('../../src/actl_xr/static/ui/text.js');
+  const X = await import('../../src/orberad_xr/static/ui/text.js');
   const words = 'aaaa bbbb cccc dddd eeee ffff gggg hhhh'; // 8 words of 4 chars: 5 chars with a space = 50 units at 20
   const ok = X.fitBlock(words, { w: 110, size: 20, line: 1.5, measure: fixed });
   assert.deepEqual(
@@ -483,7 +483,7 @@ test('fitBlock: wraps; maxLines / h shrink first, then cut with an ellipsis on t
 });
 
 test('glyphMeasure: advances at 100 px from the table, the safety factor, nearest weight, an unknown char counts as the widest', async () => {
-  const X = await import('../../src/actl_xr/static/ui/text.js');
+  const X = await import('../../src/orberad_xr/static/ui/text.js');
   const table = {
     sans: { 500: { a: 50, b: 60, ' ': 30 }, 800: { a: 70, b: 80, ' ': 40 } },
     mono: { 500: { a: 60, ' ': 60 } },
@@ -501,7 +501,7 @@ test('glyphMeasure: advances at 100 px from the table, the safety factor, neares
 });
 
 test('the committed glyph table (fixtures/xrglyphs.json) covers ASCII and the UI symbols at every weight, and agrees with itself', async () => {
-  const X = await import('../../src/actl_xr/static/ui/text.js');
+  const X = await import('../../src/orberad_xr/static/ui/text.js');
   const t = JSON.parse(
     fs.readFileSync(path.join(import.meta.dirname, 'fixtures/xrglyphs.json'), 'utf8'),
   );

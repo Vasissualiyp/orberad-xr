@@ -2,9 +2,9 @@
 // fingertip bug reproduced. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as J from '../../src/actl_xr/static/grab/jitter.js';
-import * as GR from '../../src/actl_xr/static/grab/grab.js';
-import { qmul, qrot, qinv } from '../../src/actl_xr/static/math/near.js';
+import * as J from '../../src/orberad_xr/static/grab/jitter.js';
+import * as GR from '../../src/orberad_xr/static/grab/grab.js';
+import { qmul, qrot, qinv } from '../../src/orberad_xr/static/math/near.js';
 
 const mulberry32 = (seed) => {
   let a = seed >>> 0;

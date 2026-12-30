@@ -7,7 +7,7 @@ import math
 import os
 
 import pytest
-from agentctl_core.testing import web
+from orberad.testing import web
 
 from e2e import xrtime
 from e2e.livekit import TURNS, calm

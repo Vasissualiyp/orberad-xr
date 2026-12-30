@@ -2,9 +2,9 @@
 // landing place and unpulls; the full text. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as W from '../../src/actl_xr/static/fleet/work.js';
-import { SPACE } from '../../src/actl_xr/static/fleet/space.js';
-import { facing } from '../../src/actl_xr/static/math/geom.js';
+import * as W from '../../src/orberad_xr/static/fleet/work.js';
+import { SPACE } from '../../src/orberad_xr/static/fleet/space.js';
+import { facing } from '../../src/orberad_xr/static/math/geom.js';
 
 test('liveRefs keeps key order, counts in-reach and kept refs as live', () => {
   const keys = ['r7', 'r2', 'r5', 'r9', 'r0', 'r3', 'r1', 'r8', 'r4', 'r6'];

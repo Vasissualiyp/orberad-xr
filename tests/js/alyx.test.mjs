@@ -2,8 +2,8 @@
 // the release -> a ballistic pull under g that comes to rest at the hand, nothing while still held. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as A from '../../src/actl_xr/static/grab/alyx.js';
-import * as P from '../../src/actl_xr/static/fleet/phys.js';
+import * as A from '../../src/orberad_xr/static/grab/alyx.js';
+import * as P from '../../src/orberad_xr/static/fleet/phys.js';
 
 const HEAD = [0, 1.6, 0],
   HAND = [0.2, 1.2, -0.4];
@@ -361,7 +361,7 @@ const mirrorPose = (q) => ({
   d: q.d ? [-q.d[0], q.d[1], q.d[2]] : undefined,
 });
 test('mirrored traces: the left and the right hand get the same decision (pull, nudge, home, still, wrist), mirrored velocities', async () => {
-  const G = await import('../../src/actl_xr/static/grab/gravity.js');
+  const G = await import('../../src/orberad_xr/static/grab/gravity.js');
   const LEFT = [-0.22, 1.15, -0.42];
   const axisL = A.flickAxis(LEFT, HEAD);
   const sideways = unit([-1, 0.1, 0]);

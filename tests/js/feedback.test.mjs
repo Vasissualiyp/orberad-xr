@@ -1,8 +1,8 @@
 // the feedback table, the rate limit, the sound gate and the motion math. Pure.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as F from '../../src/actl_xr/static/ui/feedback.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
+import * as F from '../../src/orberad_xr/static/ui/feedback.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
 
 const P = { haptics: 1, haptic: 1, sound: 0 };
 
@@ -134,7 +134,7 @@ test('motion math: ease, the knob slide, the shimmer window, the arm ring, the h
 });
 
 test('the feel keys: the Tuning rows exist, start at the table defaults and the server ranges match', async () => {
-  const tune = await import('../../src/actl_xr/static/tuning/tune.js');
+  const tune = await import('../../src/orberad_xr/static/tuning/tune.js');
   for (const [k, def] of [
     ['ui.haptics', 1],
     ['ui.haptic', 1],

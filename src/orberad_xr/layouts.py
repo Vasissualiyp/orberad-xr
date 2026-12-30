@@ -7,9 +7,9 @@ import json
 import math
 import secrets
 
-from agentctl_core.kernel.store import JsonStore
+from orberad.kernel.store import JsonStore
 
-from actl_xr.store import (
+from orberad_xr.store import (
     AGENT_RE,
     GID_RE,
     LIMITS,

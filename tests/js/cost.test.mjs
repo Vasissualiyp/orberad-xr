@@ -3,10 +3,10 @@
 // step, and the one drop-time relaxation of 200 items (capped at RELAX.itersBig).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as SP from '../../src/actl_xr/static/grab/spring.js';
-import * as TIP from '../../src/actl_xr/static/grab/tip.js';
-import * as SW from '../../src/actl_xr/static/grab/swim.js';
-import * as RL from '../../src/actl_xr/static/grab/relax.js';
+import * as SP from '../../src/orberad_xr/static/grab/spring.js';
+import * as TIP from '../../src/orberad_xr/static/grab/tip.js';
+import * as SW from '../../src/orberad_xr/static/grab/swim.js';
+import * as RL from '../../src/orberad_xr/static/grab/relax.js';
 
 const N = 200;
 const pts = Array.from({ length: N }, (_, i) => {

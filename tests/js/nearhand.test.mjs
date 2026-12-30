@@ -2,15 +2,15 @@
 // the two-hand release grace, the workspace count, the legacy grab switch of the input machine, the ghost fx's pose.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as I from '../../src/actl_xr/static/input/input.js';
-import { grabTarget } from '../../src/actl_xr/static/input/rules.js';
-import { place as L_place, rotBegin, rotFollow } from '../../src/actl_xr/static/math/geom.js';
-import { ROOMTIP } from '../../src/actl_xr/static/kernel/dims.js';
-import * as G from '../../src/actl_xr/static/grab/grab.js';
-import * as W from '../../src/actl_xr/static/fleet/work.js';
-import * as S from '../../src/actl_xr/static/fleet/store.js';
-import { SPACE } from '../../src/actl_xr/static/fleet/space.js';
-import { qrot } from '../../src/actl_xr/static/math/near.js';
+import * as I from '../../src/orberad_xr/static/input/input.js';
+import { grabTarget } from '../../src/orberad_xr/static/input/rules.js';
+import { place as L_place, rotBegin, rotFollow } from '../../src/orberad_xr/static/math/geom.js';
+import { ROOMTIP } from '../../src/orberad_xr/static/kernel/dims.js';
+import * as G from '../../src/orberad_xr/static/grab/grab.js';
+import * as W from '../../src/orberad_xr/static/fleet/work.js';
+import * as S from '../../src/orberad_xr/static/fleet/store.js';
+import { SPACE } from '../../src/orberad_xr/static/fleet/space.js';
+import { qrot } from '../../src/orberad_xr/static/math/near.js';
 
 const near3 = (a, b, eps = 1e-6) =>
   a.forEach((v, i) => assert.ok(Math.abs(v - b[i]) <= eps, `${a} vs ${b}`));
@@ -68,7 +68,7 @@ test('no chat on the ray: the near sphere / the ray hit as before', () => {
 });
 
 test('target.panelFirst 0 is the old order for the grip (the sphere the hand is in wins)', async () => {
-  const T = await import('../../src/actl_xr/static/math/target.js');
+  const T = await import('../../src/orberad_xr/static/math/target.js');
   const was = T.TARGET.panelFirst;
   try {
     T.TARGET.panelFirst = 0;
@@ -290,7 +290,7 @@ test('the room tip defaults to the ray origin (the drawn beam starts there, 0 m)
 });
 
 // ---- two hands -> one hand: the single-hand offset is re-derived from the CURRENT state ----------------------------------
-import { qmul as Qmul, qrot as Qrot } from '../../src/actl_xr/static/math/near.js';
+import { qmul as Qmul, qrot as Qrot } from '../../src/orberad_xr/static/math/near.js';
 function mulberry(a) {
   return () => {
     a |= 0;

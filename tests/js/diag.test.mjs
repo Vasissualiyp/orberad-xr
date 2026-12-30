@@ -21,7 +21,7 @@ import {
   mergePeak,
   cleanLog,
   layersInfo,
-} from '../../src/actl_xr/static/kernel/diag.js';
+} from '../../src/orberad_xr/static/kernel/diag.js';
 import {
   crashPending,
   crashStart,
@@ -36,7 +36,7 @@ import {
   perfLine,
   createGpuTimer,
   countLayer,
-} from '../../src/actl_xr/static/kernel/perf.js';
+} from '../../src/orberad_xr/static/kernel/perf.js';
 
 const src = (over = {}) => ({
   handedness: 'left',

@@ -10,13 +10,13 @@ from collections.abc import Callable, Mapping
 from dataclasses import dataclass, field
 from typing import Any
 
-from agentctl_core.kernel.errors import PointError
+from orberad.kernel.errors import PointError
 
-from actl_xr.roomfields import OBJ_KINDS
-from actl_xr.store import LIMITS
-from actl_xr.tuning import OWN_PREFIXES
+from orberad_xr.roomfields import OBJ_KINDS
+from orberad_xr.store import LIMITS
+from orberad_xr.tuning import OWN_PREFIXES
 
-log = logging.getLogger("actl.xr")
+log = logging.getLogger("orberad.xr")
 
 # as the browser's table takes them (tuning/tune.js addTable)
 KEY_RE = re.compile(r"[a-z][a-zA-Z0-9]*\.[a-zA-Z][a-zA-Z0-9]*")

@@ -5,7 +5,7 @@ does in edge cases is in [behaviour.md](behaviour.md).
 
 ## Folders
 
-The page's code is in `src/actl_xr/static/`. Imports only go down this list. Two dynamic imports go up, on purpose:
+The page's code is in `src/orberad_xr/static/`. Imports only go down this list. Two dynamic imports go up, on purpose:
 `page/hello.js` loads `ctl/start.js` when a session or the preview starts, and `ctl/roomwire.js` loads the rooms when
 the listing has a room.
 
@@ -63,7 +63,7 @@ function handed out as a value is `bound(ctx, f)`, cached per pair so that its i
 
 ## Server
 
-`src/actl_xr/`, one owner and one store.
+`src/orberad_xr/`, one owner and one store.
 
 | module | what |
 |---|---|
@@ -76,7 +76,7 @@ function handed out as a value is `bound(ctx, f)`, cached per pair so that its i
 | `probes.py`, `movesets.py`, `shots.py` | probe reports, recorded movements, headset screenshots |
 | `routes.py`, `page.py` | the routes under `/api/x/xr/` and the page |
 | `settings.py` | the settings and the listing that carries them |
-| `cli.py`, `clitext.py` | `actl xr` |
+| `cli.py`, `clitext.py` | `orberad xr` |
 
 Layouts, tuning and rooms are one JSON file (`web-xr.json`) in the plugin's state directory; probe reports
 (`xr-probes.jsonl`), movesets (`xr-movesets/`) and screenshots (`xr-shots/`) are files of their own beside it.
@@ -91,7 +91,7 @@ current value, an unknown body key is 400, a body over its cap is 413.
 
 A signed-in device that may only look gets the page and the listing (layouts, tuning, rooms, the host word settings,
 session fields). It gets no probe report, log, moveset or screenshot: those are read on the server's machine with
-`actl xr`, and no route gives them back. It may start the preview or a session read only; a write answers 403.
+`orberad xr`, and no route gives them back. It may start the preview or a session read only; a write answers 403.
 
 xr has no route of its own that answers a prompt or ends an agent. Both go to core's routes, which only a person may
 call; the page sends them only from its confirm panel. Push to talk only fills the draft; sending is a separate press.

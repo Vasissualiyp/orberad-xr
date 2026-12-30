@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-export const STATIC = path.join(import.meta.dirname, '../../src/actl_xr/static');
+export const STATIC = path.join(import.meta.dirname, '../../src/orberad_xr/static');
 
 export const GROUPS = {
   chat: ['chat/*.js'],

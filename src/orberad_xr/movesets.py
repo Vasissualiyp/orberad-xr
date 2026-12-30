@@ -8,8 +8,8 @@ import json
 import re
 from pathlib import Path
 
-from actl_xr.layouts import _dev
-from actl_xr.store import LIMITS, _json_files, _locked, _now, _num, _write_path
+from orberad_xr.layouts import _dev
+from orberad_xr.store import LIMITS, _json_files, _locked, _now, _num, _write_path
 
 MOVESETS = "xr-movesets"
 MOVESET_NF = 31  # integers per row (static/input/rec.js FIELDS)

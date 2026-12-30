@@ -1,12 +1,12 @@
 // The room tip, far placement, point editing and named points. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
-import { step } from '../../src/actl_xr/static/rooms/wiz.js';
-import { initial, movedCm } from '../../src/actl_xr/static/rooms/wizsolve.js';
-import { ROOMTIP, POINTSTICK, STICK } from '../../src/actl_xr/static/kernel/dims.js';
-import { roomPageSpec } from '../../src/actl_xr/static/rooms/menuroom.js';
-import * as XT from '../../src/actl_xr/static/ui/theme.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
+import { step } from '../../src/orberad_xr/static/rooms/wiz.js';
+import { initial, movedCm } from '../../src/orberad_xr/static/rooms/wizsolve.js';
+import { ROOMTIP, POINTSTICK, STICK } from '../../src/orberad_xr/static/kernel/dims.js';
+import { roomPageSpec } from '../../src/orberad_xr/static/rooms/menuroom.js';
+import * as XT from '../../src/orberad_xr/static/ui/theme.js';
 
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 const near = (a, b, tol = 1e-6) => assert.ok(dist(a, b) < tol, JSON.stringify([a, b]));

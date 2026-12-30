@@ -10,7 +10,7 @@ import copy
 import json
 import logging
 
-from actl_xr.roomfields import (
+from orberad_xr.roomfields import (
     OBJ_ID_RE,
     OBJ_KINDS,
     _clean_str,
@@ -18,9 +18,9 @@ from actl_xr.roomfields import (
     _room_pos,
     _room_rot,
 )
-from actl_xr.store import LIMITS, XrError
+from orberad_xr.store import LIMITS, XrError
 
-log = logging.getLogger("actl.xr")
+log = logging.getLogger("orberad.xr")
 
 
 def _clean_ext(kind, ext) -> dict:

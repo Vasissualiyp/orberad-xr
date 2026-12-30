@@ -8,8 +8,8 @@ from pathlib import Path
 
 import pytest
 
-from actl_xr import movesets, probes
-from actl_xr.store import LIMITS, XrError
+from orberad_xr import movesets, probes
+from orberad_xr.store import LIMITS, XrError
 from probedata import moveset, rows
 
 STATIC = Path(movesets.__file__).resolve().parent / "static"

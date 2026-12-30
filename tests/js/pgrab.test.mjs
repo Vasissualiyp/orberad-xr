@@ -1,10 +1,10 @@
 // The panel grab model. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as G from '../../src/actl_xr/static/grab/pgrab.js';
-import * as S from '../../src/actl_xr/static/grab/scale.js';
-import { stickAxes } from '../../src/actl_xr/static/input/rules.js';
-import { STICK } from '../../src/actl_xr/static/kernel/dims.js';
+import * as G from '../../src/orberad_xr/static/grab/pgrab.js';
+import * as S from '../../src/orberad_xr/static/grab/scale.js';
+import { stickAxes } from '../../src/orberad_xr/static/input/rules.js';
+import { STICK } from '../../src/orberad_xr/static/kernel/dims.js';
 
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 const qYaw = (a) => [0, Math.sin(a / 2), 0, Math.cos(a / 2)];

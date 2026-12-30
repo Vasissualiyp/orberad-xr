@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from agentctl_core.testing import plugins
+from orberad.testing import plugins
 
 TREE = Path(__file__).resolve().parents[1]
 

@@ -1,10 +1,10 @@
 // approximate alignment from two points (pure solve, ghost prediction, confirmed vs predicted bookkeeping).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { step } from '../../src/actl_xr/static/rooms/wiz.js';
-import { initial } from '../../src/actl_xr/static/rooms/wizsolve.js';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
-import { yawQuat } from '../../src/actl_xr/static/math/geom.js';
+import { step } from '../../src/orberad_xr/static/rooms/wiz.js';
+import { initial } from '../../src/orberad_xr/static/rooms/wizsolve.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
+import { yawQuat } from '../../src/orberad_xr/static/math/geom.js';
 import { bench } from './gen/rooms.mjs';
 
 const near = (a, b, tol = 1e-3) =>

@@ -2,12 +2,12 @@
 // and the release velocity / response curve. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as P from '../../src/actl_xr/static/fleet/phys.js';
-import * as A from '../../src/actl_xr/static/grab/alyx.js';
-import { pickTarget, inputRule, remoteDragPos } from '../../src/actl_xr/static/input/rules.js';
-import { agentTargetable, rotBetween } from '../../src/actl_xr/static/math/geom.js';
-import * as I from '../../src/actl_xr/static/input/input.js';
-import { fitVelocity } from '../../src/actl_xr/static/math/near.js';
+import * as P from '../../src/orberad_xr/static/fleet/phys.js';
+import * as A from '../../src/orberad_xr/static/grab/alyx.js';
+import { pickTarget, inputRule, remoteDragPos } from '../../src/orberad_xr/static/input/rules.js';
+import { agentTargetable, rotBetween } from '../../src/orberad_xr/static/math/geom.js';
+import * as I from '../../src/orberad_xr/static/input/input.js';
+import { fitVelocity } from '../../src/orberad_xr/static/math/near.js';
 // these numbers are for a throw with launch x 1; PHYS.throwForce defaults to 1.25
 P.PHYS.throwForce = 1;
 

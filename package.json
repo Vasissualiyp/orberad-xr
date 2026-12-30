@@ -1,7 +1,7 @@
 {
-  "name": "actl-xr-dev",
+  "name": "orberad-xr-dev",
   "private": true,
   "type": "module",
   "license": "AGPL-3.0-or-later",
-  "description": "Makes node read the browser code as ES modules. eslint and prettier come from agentctl-core."
+  "description": "Makes node read the browser code as ES modules. eslint and prettier come from orberad."
 }

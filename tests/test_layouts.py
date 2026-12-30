@@ -5,11 +5,11 @@ import stat
 from pathlib import Path
 
 import pytest
-from agentctl_core.kernel.store import JsonStore
-from agentctl_core.testing import plugins, web
+from orberad.kernel.store import JsonStore
+from orberad.testing import plugins, web
 
-from actl_xr import layouts, settings, store
-from actl_xr.store import XrError
+from orberad_xr import layouts, settings, store
+from orberad_xr.store import XrError
 
 TREE = Path(__file__).resolve().parents[1]
 WORDS = {"host_prefixes": ["lab-"], "host_suffixes": ["-pc"]}
@@ -595,8 +595,8 @@ def test_only_short_plain_texts_of_a_config_file_are_passed_on():
 
 
 def test_the_web_may_set_the_host_words_and_the_listing_has_them_after_a_restart(tmp_path):
-    home = plugins.home_with(TREE, tmp_path / "actl-home")
-    env = {"ACTL_HOME": str(home)}
+    home = plugins.home_with(TREE, tmp_path / "orberad-home")
+    env = {"ORBERAD_HOME": str(home)}
     with web.ServerProcess(env=env) as server:
         owner = web.pair(server.url, server.pair_link)
         assert owner.get("/api/x/xr/").json()["settings"] == NONE

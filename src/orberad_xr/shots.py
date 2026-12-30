@@ -11,9 +11,9 @@ import re
 import time
 from pathlib import Path
 
-from actl_xr.layouts import _dev
-from actl_xr.movesets import AIM_NAMES
-from actl_xr.store import (
+from orberad_xr.layouts import _dev
+from orberad_xr.movesets import AIM_NAMES
+from orberad_xr.store import (
     LIMITS,
     XrError,
     _json_files,

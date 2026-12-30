@@ -5,10 +5,10 @@ import json
 import math
 
 import pytest
-from agentctl_core.kernel.paths import Paths
+from orberad.kernel.paths import Paths
 from playwright.sync_api import expect
 
-from actl_xr import probes
+from orberad_xr import probes
 from e2e import xrtime
 from e2e.livekit import hands, live
 from e2e.roomkit import api_post, pose

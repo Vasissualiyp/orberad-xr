@@ -10,14 +10,14 @@ import {
   sample,
   merge,
   cleanLearned,
-} from '../../src/actl_xr/static/input/buttons.js';
+} from '../../src/orberad_xr/static/input/buttons.js';
 import {
   physMap,
   cleanPhys,
   LOGICAL,
   assignPhys,
   migrateBtnMap,
-} from '../../src/actl_xr/static/input/logical.js';
+} from '../../src/orberad_xr/static/input/logical.js';
 
 const mkPad = (pressed) => ({
   buttons: Array.from({ length: 16 }, (_, i) => ({

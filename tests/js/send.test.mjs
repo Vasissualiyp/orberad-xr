@@ -1,10 +1,10 @@
 // the chat's Send button is a readable filled disc in every state, and the send state machine.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as S from '../../src/actl_xr/static/ui/send.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
-import { BTN } from '../../src/actl_xr/static/ui/icons.js';
-import { chatPage } from '../../src/actl_xr/static/chat/page.js';
+import * as S from '../../src/orberad_xr/static/ui/send.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
+import { BTN } from '../../src/orberad_xr/static/ui/icons.js';
+import { chatPage } from '../../src/orberad_xr/static/chat/page.js';
 
 const base = {
   title: 'a',

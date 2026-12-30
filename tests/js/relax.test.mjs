@@ -1,8 +1,8 @@
 // soft repulsion inside a group (grab/relax.js). Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as RL from '../../src/actl_xr/static/grab/relax.js';
-import { D } from '../../src/actl_xr/static/kernel/dims.js';
+import * as RL from '../../src/orberad_xr/static/grab/relax.js';
+import { D } from '../../src/orberad_xr/static/kernel/dims.js';
 
 const near = (a, b, eps = 1e-9) => assert.ok(Math.abs(a - b) <= eps, `${a} vs ${b}`);
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);

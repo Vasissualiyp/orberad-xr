@@ -1,7 +1,7 @@
 // the play-space walk out: session visibility, tracking, resets and bounds are logged; the session is kept and re-synced.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as V from '../../src/actl_xr/static/scene/vis.js';
+import * as V from '../../src/orberad_xr/static/scene/vis.js';
 
 function fakeSession(state = 'visible') {
   const ls = {};

@@ -1,7 +1,7 @@
 // the button legend of a mode's logical table (kinds/modes.js legendFromTable); the sample table `a` stands for a mode's own
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as M from '../../src/actl_xr/static/kinds/modes.js';
+import * as M from '../../src/orberad_xr/static/kinds/modes.js';
 import { SAMPLE_TABLES as ST } from './fixtures/tables.mjs';
 
 test('the legend is generated from a logical button table', () => {

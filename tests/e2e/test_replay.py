@@ -8,9 +8,9 @@ import copy
 import json
 
 import pytest
-from agentctl_core.kernel.paths import Paths
+from orberad.kernel.paths import Paths
 
-from actl_xr import movesets
+from orberad_xr import movesets
 from e2e import replay
 from e2e.roomkit import App, aim_pose, pose, turn
 from e2e.test_page import until

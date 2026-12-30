@@ -9,13 +9,13 @@ from __future__ import annotations
 from collections.abc import Callable, Mapping
 from typing import Any
 
-from agentctl_core.kernel.contrib import Policy, Route
-from agentctl_core.kernel.store import JsonStore
-from agentctl_core.kernel.types import Event
-from agentctl_core.web.http import HttpError, Request
+from orberad.kernel.contrib import Policy, Route
+from orberad.kernel.store import JsonStore
+from orberad.kernel.types import Event
+from orberad.web.http import HttpError, Request
 
-from actl_xr import layouts, points, probes, rooms, settings, shots, tuning
-from actl_xr.store import LAYOUT_ID_RE, ROOM_ID_RE, XrError
+from orberad_xr import layouts, points, probes, rooms, settings, shots, tuning
+from orberad_xr.store import LAYOUT_ID_RE, ROOM_ID_RE, XrError
 
 BASE = "/api/x/xr"
 RATE = "xr"
@@ -136,7 +136,7 @@ def _room_routes(
 
 
 def _upload_routes(js: JsonStore, values: Mapping[str, Any], post: Callable) -> list[Route]:
-    """What the headset page sends for later reading (`actl xr`): no route gives it back."""
+    """What the headset page sends for later reading (`orberad xr`): no route gives it back."""
 
     def probe(req: Request) -> Any:
         body = _body(req)

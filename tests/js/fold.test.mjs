@@ -1,7 +1,7 @@
 // Optimistic project fold/unfold (grab/fold.js). Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as F from '../../src/actl_xr/static/grab/fold.js';
+import * as F from '../../src/orberad_xr/static/grab/fold.js';
 
 const near = (a, b, eps = 1e-9) => assert.ok(Math.abs(a - b) <= eps, `${a} vs ${b}`);
 

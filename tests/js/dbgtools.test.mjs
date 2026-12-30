@@ -1,10 +1,10 @@
 // the Debug > Tools page spec and hosted controller.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as D from '../../src/actl_xr/static/debug/tools.js';
-import { layout } from '../../src/actl_xr/static/ui/ui.js';
-import { labelProblems } from '../../src/actl_xr/static/ui/audit.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
+import * as D from '../../src/orberad_xr/static/debug/tools.js';
+import { layout } from '../../src/orberad_xr/static/ui/ui.js';
+import { labelProblems } from '../../src/orberad_xr/static/ui/audit.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
 import { measure } from './fitkit.mjs';
 
 const find = (spec, id) => spec.buttons.find((b) => b.id === id);
@@ -64,7 +64,7 @@ test('toolsPage: every state has clean labels (idle, learning, probe busy, probe
 
 test('the Haptics card says plainly when no source has an actuator, and wraps the whole why', async () => {
   const { noHapticsSummary, NO_HAPTICS } =
-    await import('../../src/actl_xr/static/input/hapdiag.js');
+    await import('../../src/orberad_xr/static/input/hapdiag.js');
   const none =
     'L [x]: gamepad xr-standard 7b, hapticActuators 0, vibrationActuator no | R [x]: gamepad xr-standard 7b, hapticActuators 0, vibrationActuator no';
   assert.equal(noHapticsSummary(none), NO_HAPTICS);
@@ -74,7 +74,7 @@ test('the Haptics card says plainly when no source has an actuator, and wraps th
     '',
   );
   assert.equal(noHapticsSummary(''), '');
-  const T = await import('../../src/actl_xr/static/debug/tools.js');
+  const T = await import('../../src/orberad_xr/static/debug/tools.js');
   const { measure } = await import('./fitkit.mjs');
   const spec = T.toolsSpec(
     {

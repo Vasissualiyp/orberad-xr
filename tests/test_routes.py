@@ -4,8 +4,8 @@ import json
 from pathlib import Path
 
 import pytest
-from agentctl_core.testing import plugins
-from agentctl_core.testing.web import pair
+from orberad.testing import plugins
+from orberad.testing.web import pair
 
 TREE = Path(__file__).resolve().parents[1]
 BASE = "/api/x/xr"
@@ -13,7 +13,7 @@ BASE = "/api/x/xr"
 
 @pytest.fixture
 def server(tmp_path):
-    with plugins.fixture_server(TREE, home=tmp_path / "actl-home") as running:
+    with plugins.fixture_server(TREE, home=tmp_path / "orberad-home") as running:
         yield running
 
 

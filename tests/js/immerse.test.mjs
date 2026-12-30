@@ -1,8 +1,8 @@
 // the agent size cap, the double press detector, the saved sizes / place and the expand -> walk -> shrink -> throw -> pull -> expand sequence
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as im from '../../src/actl_xr/static/grab/immerse.js';
-import { D } from '../../src/actl_xr/static/kernel/dims.js';
+import * as im from '../../src/orberad_xr/static/grab/immerse.js';
+import { D } from '../../src/orberad_xr/static/kernel/dims.js';
 
 const near = (a, b, e = 1e-3) => assert.ok(Math.abs(a - b) <= e, `${a} vs ${b}`);
 const near3 = (a, b, e = 1e-3) => a.forEach((v, i) => near(v, b[i], e));

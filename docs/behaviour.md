@@ -47,7 +47,7 @@ What the headset does in edge cases, including limits that are known and kept.
 - A report holding NaN or infinity is refused.
 - At most 4 movesets per report, each up to about two minutes and 3700 rows; a screenshot is at most 600 KB, 12 a
   minute for each device.
-- `actl xr` replaces control, bidi-override and surrogate characters in what it prints.
+- `orberad xr` replaces control, bidi-override and surrogate characters in what it prints.
 
 ## Known quirks
 

@@ -1,8 +1,8 @@
 // markdown in the headset chats (md.js parser, styled-run layout, painter) and its use by text.js chatLayout.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as M from '../../src/actl_xr/static/ui/md.js';
-import * as X from '../../src/actl_xr/static/ui/text.js';
+import * as M from '../../src/orberad_xr/static/ui/md.js';
+import * as X from '../../src/orberad_xr/static/ui/text.js';
 
 const flags = (rs) =>
   rs

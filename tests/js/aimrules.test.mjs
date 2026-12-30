@@ -2,18 +2,18 @@
 // the converted hover's centre, project heads and drops through the drawn transform.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as I from '../../src/actl_xr/static/input/input.js';
+import * as I from '../../src/orberad_xr/static/input/input.js';
 import {
   triggerRule,
   isPureHand,
   grabTarget,
   localOffset,
-} from '../../src/actl_xr/static/input/rules.js';
-import { yawQuat, yawOf } from '../../src/actl_xr/static/math/geom.js';
-import { sceneModel, dropAction } from '../../src/actl_xr/static/fleet/model.js';
-import { LAYOUT3D } from '../../src/actl_xr/static/kernel/dims.js';
-import { drawnModel } from '../../src/actl_xr/static/fleet/layout.js';
-import { qmul, qrot, qinv } from '../../src/actl_xr/static/math/near.js';
+} from '../../src/orberad_xr/static/input/rules.js';
+import { yawQuat, yawOf } from '../../src/orberad_xr/static/math/geom.js';
+import { sceneModel, dropAction } from '../../src/orberad_xr/static/fleet/model.js';
+import { LAYOUT3D } from '../../src/orberad_xr/static/kernel/dims.js';
+import { drawnModel } from '../../src/orberad_xr/static/fleet/layout.js';
+import { qmul, qrot, qinv } from '../../src/orberad_xr/static/math/near.js';
 
 const near = (a, b, eps = 1e-3, msg = '') =>
   assert.ok(Math.abs(a - b) <= eps, `${msg} ${a} vs ${b}`);

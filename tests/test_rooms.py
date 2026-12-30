@@ -6,12 +6,12 @@ import time
 from pathlib import Path
 
 import pytest
-from agentctl_core.kernel.store import JsonStore
-from agentctl_core.testing import plugins
-from agentctl_core.testing.web import pair
+from orberad.kernel.store import JsonStore
+from orberad.testing import plugins
+from orberad.testing.web import pair
 
-from actl_xr import layouts, points, rooms, routes, settings, store
-from actl_xr.store import ROOM_ID_RE, XrError
+from orberad_xr import layouts, points, rooms, routes, settings, store
+from orberad_xr.store import ROOM_ID_RE, XrError
 from roomdata import (
     PLACE,
     aligned,
@@ -330,7 +330,7 @@ def test_the_room_routes_are_audited_by_name():
 
 @pytest.fixture
 def server(tmp_path):
-    with plugins.fixture_server(TREE, home=tmp_path / "actl-home") as running:
+    with plugins.fixture_server(TREE, home=tmp_path / "orberad-home") as running:
         yield running
 
 

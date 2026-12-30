@@ -4,7 +4,7 @@
 //
 //   node tests/js/gen/movesets.mjs
 import { writeFileSync } from 'node:fs';
-import { ENC, FIELDS, encodeRows, packFrame } from '../../../src/actl_xr/static/input/rec.js';
+import { ENC, FIELDS, encodeRows, packFrame } from '../../../src/orberad_xr/static/input/rec.js';
 
 const out = new URL('../fixtures/movesets/', import.meta.url);
 const RATE = 30;

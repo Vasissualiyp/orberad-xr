@@ -1,10 +1,10 @@
 // xrroomwiz pure state machine, one test per event/rule.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { step } from '../../src/actl_xr/static/rooms/wiz.js';
-import { initial } from '../../src/actl_xr/static/rooms/wizsolve.js';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
-import { yawQuat, yawOf } from '../../src/actl_xr/static/math/geom.js';
+import { step } from '../../src/orberad_xr/static/rooms/wiz.js';
+import { initial } from '../../src/orberad_xr/static/rooms/wizsolve.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
+import { yawQuat, yawOf } from '../../src/orberad_xr/static/math/geom.js';
 import { staggered } from './gen/rooms.mjs';
 
 const approx = (a, b, tol = 1e-6) => assert.ok(Math.abs(a - b) <= tol, `${a} !~ ${b}`);

@@ -1,7 +1,7 @@
 // the movement recorder (pure). node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as R from '../../src/actl_xr/static/input/rec.js';
+import * as R from '../../src/orberad_xr/static/input/rec.js';
 
 const hand = (x, over = {}) => ({
   src: 'grip',
@@ -232,7 +232,7 @@ test('store: marks and meta are in the payload and the description', () => {
 });
 
 test('cardSub and trace: the card line without the name, and the head path from above inside the box', async () => {
-  const R = await import('../../src/actl_xr/static/input/rec.js');
+  const R = await import('../../src/orberad_xr/static/input/rec.js');
   const rec = R.createRecorder();
   rec.start(0, { aim: 'ray' });
   for (let i = 0; i < 40; i++)

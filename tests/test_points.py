@@ -6,12 +6,12 @@ import time
 from pathlib import Path
 
 import pytest
-from agentctl_core.kernel.errors import PointError
-from agentctl_core.testing import plugins
+from orberad.kernel.errors import PointError
+from orberad.testing import plugins
 
-from actl_xr import points, rooms
-from actl_xr.roomobjects import _norm_room_objects
-from actl_xr.store import XrError
+from orberad_xr import points, rooms
+from orberad_xr.roomobjects import _norm_room_objects
+from orberad_xr.store import XrError
 from roomdata import obj
 
 TREE = Path(__file__).resolve().parents[1]
@@ -21,7 +21,7 @@ BASE = "/api/x/xr"
 KIT = """
 import time
 
-from actl_xr.points import RoomKind, SessionField
+from orberad_xr.points import RoomKind, SessionField
 
 
 def plant(ext):
@@ -68,7 +68,7 @@ def plant(**over):
 
 @pytest.fixture
 def home(tmp_path):
-    return tmp_path / "actl-home"
+    return tmp_path / "orberad-home"
 
 
 @pytest.fixture

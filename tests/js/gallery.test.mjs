@@ -9,12 +9,12 @@ import {
   galleryPress,
   gallerySlide,
   sliderInfo,
-} from '../../src/actl_xr/static/debug/gallery.js';
-import { galleryPages, fitPage, PAGES } from '../../src/actl_xr/static/debug/gallerypages.js';
-import { fit } from '../../src/actl_xr/static/ui/audit.js';
-import { withZoom } from '../../src/actl_xr/static/ui/zoom.js';
-import { hitWithSlop, sliderGeom } from '../../src/actl_xr/static/ui/widgets.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
+} from '../../src/orberad_xr/static/debug/gallery.js';
+import { galleryPages, fitPage, PAGES } from '../../src/orberad_xr/static/debug/gallerypages.js';
+import { fit } from '../../src/orberad_xr/static/ui/audit.js';
+import { withZoom } from '../../src/orberad_xr/static/ui/zoom.js';
+import { hitWithSlop, sliderGeom } from '../../src/orberad_xr/static/ui/widgets.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
 import { measure, checkCase } from './fitkit.mjs';
 
 test('FIT_CASES: every atom is clean at its zooms (0.5, 1, 2, 3; a few stop at 2), the long-name cases at 0.5 and 1', () => {

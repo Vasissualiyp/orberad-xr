@@ -1,8 +1,8 @@
 // Writes fixtures/layout.json: the flat-ring scene model (LAYOUT3D off) of a made-up fleet of four groups.
 // Run: node tests/js/gen/layout.mjs
 import { writeFileSync } from 'node:fs';
-import { sceneModel } from '../../../src/actl_xr/static/fleet/model.js';
-import { LAYOUT3D } from '../../../src/actl_xr/static/kernel/dims.js';
+import { sceneModel } from '../../../src/orberad_xr/static/fleet/model.js';
+import { LAYOUT3D } from '../../../src/orberad_xr/static/kernel/dims.js';
 
 // group id -> agent keys: one with a project, one with a few loose agents, one crowded, one empty
 const GROUPS = {

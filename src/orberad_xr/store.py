@@ -18,8 +18,8 @@ from contextlib import contextmanager
 from datetime import UTC, datetime
 from pathlib import Path
 
-from agentctl_core.kernel.errors import StoreError
-from agentctl_core.kernel.store import JsonStore
+from orberad.kernel.errors import StoreError
+from orberad.kernel.store import JsonStore
 
 FILE = "web-xr"  # <state>/plugins/xr/web-xr.json
 LIMITS = {

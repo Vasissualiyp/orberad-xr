@@ -2,10 +2,10 @@
 // real Chromium by scripts/glyph_widths.py); `LONG` the worst-case strings every panel must survive; `checkCase(case)` -> problems[].
 import fs from 'node:fs';
 import path from 'node:path';
-import { glyphMeasure } from '../../src/actl_xr/static/ui/text.js';
-import { withZoom } from '../../src/actl_xr/static/ui/zoom.js';
-import { fit } from '../../src/actl_xr/static/ui/audit.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
+import { glyphMeasure } from '../../src/orberad_xr/static/ui/text.js';
+import { withZoom } from '../../src/orberad_xr/static/ui/zoom.js';
+import { fit } from '../../src/orberad_xr/static/ui/audit.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
 
 export const TABLE = JSON.parse(
   fs.readFileSync(path.join(import.meta.dirname, 'fixtures/xrglyphs.json'), 'utf8'),

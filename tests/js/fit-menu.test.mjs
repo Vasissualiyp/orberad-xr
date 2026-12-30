@@ -1,7 +1,7 @@
 // the menu, Debug, Tuning, Movesets / Screenshots pages and the small panels of ctl/: layout, paging, fit.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { menuPage, menuSpec, roomRow, menuHelpRows } from '../../src/actl_xr/static/menu/menu.js';
+import { menuPage, menuSpec, roomRow, menuHelpRows } from '../../src/orberad_xr/static/menu/menu.js';
 import {
   ID_TABLE,
   toastSpec,
@@ -12,14 +12,14 @@ import {
   toneOfText,
   lockHintSpec,
   lockHintState,
-} from '../../src/actl_xr/static/menu/fit.js';
+} from '../../src/orberad_xr/static/menu/fit.js';
 import {
   debugPage,
   debugSpec,
   logTone,
   armStep,
   tabGo,
-} from '../../src/actl_xr/static/menu/debug.js';
+} from '../../src/orberad_xr/static/menu/debug.js';
 import {
   tuneSubs,
   tuneSpec,
@@ -29,12 +29,12 @@ import {
   snapTune,
   topicsPage,
   changedIn,
-} from '../../src/actl_xr/static/menu/tuning.js';
-import { setsPage, SHOTS_CFG } from '../../src/actl_xr/static/menu/movesets.js';
-import { PAGES, KEYS, TUNE } from '../../src/actl_xr/static/tuning/tune.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
-import { audit as UI_audit } from '../../src/actl_xr/static/ui/audit.js';
-import { layout } from '../../src/actl_xr/static/ui/ui.js';
+} from '../../src/orberad_xr/static/menu/tuning.js';
+import { setsPage, SHOTS_CFG } from '../../src/orberad_xr/static/menu/movesets.js';
+import { PAGES, KEYS, TUNE } from '../../src/orberad_xr/static/tuning/tune.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
+import { audit as UI_audit } from '../../src/orberad_xr/static/ui/audit.js';
+import { layout } from '../../src/orberad_xr/static/ui/ui.js';
 import { measure, LONG, checkCase } from './fitkit.mjs';
 
 const audit = (spec, kind, w, h) => {

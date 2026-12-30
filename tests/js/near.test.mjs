@@ -1,7 +1,7 @@
 // near grab without the ray. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as N from '../../src/actl_xr/static/math/near.js';
+import * as N from '../../src/orberad_xr/static/math/near.js';
 const NN = N;
 
 const near = (a, b, eps = 1e-9) => assert.ok(Math.abs(a - b) <= eps, `${a} vs ${b}`);

@@ -1,12 +1,12 @@
 // alignment presets (pure bookkeeping, the preset-aware wizard, the store ops) and the re-derived quality thresholds.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
-import { initial } from '../../src/actl_xr/static/rooms/wizsolve.js';
-import { step } from '../../src/actl_xr/static/rooms/wiz.js';
-import * as S from '../../src/actl_xr/static/rooms/store.js';
-import { KEYS, defaults, apply } from '../../src/actl_xr/static/tuning/tune.js';
-import { yawQuat } from '../../src/actl_xr/static/math/geom.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
+import { initial } from '../../src/orberad_xr/static/rooms/wizsolve.js';
+import { step } from '../../src/orberad_xr/static/rooms/wiz.js';
+import * as S from '../../src/orberad_xr/static/rooms/store.js';
+import { KEYS, defaults, apply } from '../../src/orberad_xr/static/tuning/tune.js';
+import { yawQuat } from '../../src/orberad_xr/static/math/geom.js';
 import { patch, wideSet } from './gen/rooms.mjs';
 
 const pts = (...ps) => ps.map((pos, i) => ({ label: 'P' + (i + 1), pos, use: true }));

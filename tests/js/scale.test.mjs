@@ -1,7 +1,7 @@
 // two-hand pinch-zoom of a group sphere, faint neighbours, level of detail. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as Z from '../../src/actl_xr/static/grab/scale.js';
+import * as Z from '../../src/orberad_xr/static/grab/scale.js';
 
 const near = (a, b, eps = 1e-3) => assert.ok(Math.abs(a - b) <= eps, `${a} vs ${b}`);
 

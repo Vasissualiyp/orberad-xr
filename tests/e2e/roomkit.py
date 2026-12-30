@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 import pytest
-from agentctl_core.testing import browser, plugins
+from orberad.testing import browser, plugins
 from playwright.sync_api import expect
 
 HERE = Path(__file__).resolve().parent
@@ -27,9 +27,9 @@ MOVED = {"origin": {"yaw": 0.5, "pos": [0.5, 0.0, -0.25]}, "features": ["local-f
 KIT = """
 from pathlib import Path
 
-from agentctl_core.kernel.contrib import AssetBundle
+from orberad.kernel.contrib import AssetBundle
 
-from actl_xr.points import RoomKind, SessionField, TuningRange
+from orberad_xr.points import RoomKind, SessionField, TuningRange
 
 
 def plant(ext):
@@ -136,7 +136,7 @@ export function register(sdk) {
 
 def kit_tree(root):
     tree = plugins.make_tree(root, "plantkit", body=KIT, requires={"xr": "*"})
-    static = tree / "src" / "actl_plantkit" / "static"
+    static = tree / "src" / "orberad_plantkit" / "static"
     static.mkdir()
     (static / "xr.js").write_text(XR_JS, encoding="utf-8")
     shutil.copy(SAMPLE, static / "samplekind.js")
@@ -145,8 +145,8 @@ def kit_tree(root):
 
 @pytest.fixture
 def plugin_env(tmp_path):
-    home = plugins.home_with([ROOT, kit_tree(tmp_path / "plantkit")], tmp_path / "actl-home")
-    return {"ACTL_HOME": str(home)}
+    home = plugins.home_with([ROOT, kit_tree(tmp_path / "plantkit")], tmp_path / "orberad-home")
+    return {"ORBERAD_HOME": str(home)}
 
 
 class App:

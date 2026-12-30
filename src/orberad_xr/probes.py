@@ -11,10 +11,10 @@ import json
 import re
 from pathlib import Path
 
-from actl_xr.layouts import _dev
-from actl_xr.movesets import _store_movesets
-from actl_xr.roomfields import RESTARTS, STRATEGIES
-from actl_xr.store import LIMITS, XrError, _locked, _now, _num, _rounded, _write_path
+from orberad_xr.layouts import _dev
+from orberad_xr.movesets import _store_movesets
+from orberad_xr.roomfields import RESTARTS, STRATEGIES
+from orberad_xr.store import LIMITS, XrError, _locked, _now, _num, _rounded, _write_path
 
 PROBES = "xr-probes.jsonl"
 

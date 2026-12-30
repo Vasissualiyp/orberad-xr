@@ -1,10 +1,10 @@
 // clue positions (pure parts).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as P from '../../src/actl_xr/static/input/cluepos.js';
-import * as C from '../../src/actl_xr/static/ctl/clues.js';
-import { TUNE, PAGES, clean, apply } from '../../src/actl_xr/static/tuning/tune.js';
-import { LOGICAL } from '../../src/actl_xr/static/input/logical.js';
+import * as P from '../../src/orberad_xr/static/input/cluepos.js';
+import * as C from '../../src/orberad_xr/static/ctl/clues.js';
+import { TUNE, PAGES, clean, apply } from '../../src/orberad_xr/static/tuning/tune.js';
+import { LOGICAL } from '../../src/orberad_xr/static/input/logical.js';
 
 const close = (a, b, e = 1e-9) => a.every((v, i) => Math.abs(v - b[i]) < e);
 const dflt = (hand, l, prof = 'oculus-touch') => C.anchorFor(l, hand, prof, {});

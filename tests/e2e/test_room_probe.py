@@ -2,9 +2,9 @@
 what the server keeps of it."""
 
 import pytest
-from agentctl_core.kernel.paths import Paths
+from orberad.kernel.paths import Paths
 
-from actl_xr import probes
+from orberad_xr import probes
 from e2e.roomkit import (  # noqa: F401  (the fixtures are used by name)
     install_mock,
     open_start,

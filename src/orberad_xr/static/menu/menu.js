@@ -277,7 +277,7 @@ export function menuPage(s = {}, measure) {
   return UIPage({
     kind,
     H: hUnits(MENU_W.base, MENU_H),
-    title: 'actl headset',
+    title: 'orberad headset',
     sub,
     sym: 'tune',
     frame: 'plain',

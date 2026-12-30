@@ -1,7 +1,7 @@
 // slide detents: `sliderAt` may return {steps, valueAt}; the detent tick fires when the held step changes; old `true` bars are untouched.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createSlides } from '../../src/actl_xr/static/ui/slide.js';
+import { createSlides } from '../../src/orberad_xr/static/ui/slide.js';
 
 function host(info) {
   const log = [],

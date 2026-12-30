@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as M from '../../src/actl_xr/static/input/menugest.js';
+import * as M from '../../src/orberad_xr/static/input/menugest.js';
 
 // drive the machine with [t, left, right, blocked] frames; returns the times it fired
 function run(frames) {

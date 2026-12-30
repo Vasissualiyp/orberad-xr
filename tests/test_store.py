@@ -2,9 +2,9 @@ import json
 import stat
 
 import pytest
-from agentctl_core.kernel.store import JsonStore
+from orberad.kernel.store import JsonStore
 
-from actl_xr import layouts, store
+from orberad_xr import layouts, store
 
 
 @pytest.fixture

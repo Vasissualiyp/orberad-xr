@@ -2,7 +2,7 @@
 // a near agent/project or near panel beats it; otherwise the nearer. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as T from '../../src/actl_xr/static/math/target.js';
+import * as T from '../../src/orberad_xr/static/math/target.js';
 
 const P1 = { panelFirst: 1 },
   P0 = { panelFirst: 0 };

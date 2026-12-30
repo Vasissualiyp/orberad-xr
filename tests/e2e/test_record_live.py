@@ -4,10 +4,10 @@ attached or discarded and sent with the report."""
 import json
 
 import pytest
-from agentctl_core.kernel.paths import Paths
+from orberad.kernel.paths import Paths
 from playwright.sync_api import expect
 
-from actl_xr import movesets
+from orberad_xr import movesets
 from e2e import xrtime
 from e2e.livekit import calm, live
 from e2e.roomkit import aim_pose

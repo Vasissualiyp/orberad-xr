@@ -3,16 +3,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { measure } from './fitkit.mjs';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
-import { roomPageSpec } from '../../src/actl_xr/static/rooms/menuroom.js';
-import { pointsPageSpec } from '../../src/actl_xr/static/rooms/menuwiz.js';
-import { presetsPageSpec, handPageSpec } from '../../src/actl_xr/static/rooms/menupoints.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
+import { roomPageSpec } from '../../src/orberad_xr/static/rooms/menuroom.js';
+import { pointsPageSpec } from '../../src/orberad_xr/static/rooms/menuwiz.js';
+import { presetsPageSpec, handPageSpec } from '../../src/orberad_xr/static/rooms/menupoints.js';
 import {
   objectsPageSpec,
   testPageSpec,
   noRoomSpec,
   ID_TABLE,
-} from '../../src/actl_xr/static/rooms/menuobjects.js';
+} from '../../src/orberad_xr/static/rooms/menuobjects.js';
 
 const ROOM = {
   name: 'Room A',

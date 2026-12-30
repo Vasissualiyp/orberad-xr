@@ -294,7 +294,7 @@ export async function report(extra = {}) {
   const r = await fetch('/api/x/xr/probe', {
     method: 'POST',
     credentials: 'same-origin',
-    headers: { 'Content-Type': 'application/json', 'x-actl-csrf': S.csrf || '' },
+    headers: { 'Content-Type': 'application/json', 'x-orberad-csrf': S.csrf || '' },
     body: JSON.stringify({ report: reportObj }),
   });
   const data = await r.json().catch(() => ({}));
@@ -308,7 +308,7 @@ export async function report(extra = {}) {
       const rs = await fetch('/api/x/xr/shot', {
         method: 'POST',
         credentials: 'same-origin',
-        headers: { 'Content-Type': 'application/json', 'x-actl-csrf': S.csrf || '' },
+        headers: { 'Content-Type': 'application/json', 'x-orberad-csrf': S.csrf || '' },
         body: JSON.stringify(sh.body),
       });
       if (rs.ok) {
@@ -338,7 +338,7 @@ export async function apiPost(path, body) {
   const r = await fetch(path, {
     method: 'POST',
     credentials: 'same-origin',
-    headers: { 'Content-Type': 'application/json', 'x-actl-csrf': S.csrf || '' },
+    headers: { 'Content-Type': 'application/json', 'x-orberad-csrf': S.csrf || '' },
     body: JSON.stringify(body || {}),
   });
   const data = await r.json().catch(() => ({}));
@@ -473,7 +473,7 @@ export function renderButtons(caps, hello) {
   );
   const back = document.createElement('a');
   back.href = '/';
-  back.textContent = 'Back to actl';
+  back.textContent = 'Back to orberad';
   const btns = [ar, vr, pv, ...(micAllowed() ? [mic] : [])];
   // the probes of other plugins: a button each, and a choice before it when the probe asks one
   for (const it of probeItems('page')) {

@@ -10,10 +10,10 @@ from __future__ import annotations
 from collections.abc import Mapping
 from typing import Any
 
-from agentctl_core.kernel.store import JsonStore
+from orberad.kernel.store import JsonStore
 
-from actl_xr import layouts, points, rooms, tuning
-from actl_xr.store import LIMITS
+from orberad_xr import layouts, points, rooms, tuning
+from orberad_xr.store import LIMITS
 
 MAX_WORDS = 8
 MAX_LEN = 32

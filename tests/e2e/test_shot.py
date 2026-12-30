@@ -2,10 +2,10 @@
 Discard, and the report that posts it to the server."""
 
 import pytest
-from agentctl_core.kernel.paths import Paths
+from orberad.kernel.paths import Paths
 from playwright.sync_api import expect
 
-from actl_xr import shots
+from orberad_xr import shots
 from e2e.livekit import live, press_panel
 
 pytestmark = pytest.mark.e2e

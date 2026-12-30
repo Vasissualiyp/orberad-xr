@@ -10,11 +10,11 @@ import json
 from dataclasses import replace
 from pathlib import Path
 
-from agentctl_core.agents.brief import derive
-from agentctl_core.groups import rules
-from agentctl_core.model.card import card_of
-from agentctl_core.model.codec import to_dict
-from agentctl_core.model.types import (
+from orberad.agents.brief import derive
+from orberad.groups import rules
+from orberad.model.card import card_of
+from orberad.model.codec import to_dict
+from orberad.model.types import (
     Agent,
     Fleet,
     Group,
@@ -31,8 +31,8 @@ from agentctl_core.model.types import (
     Turn,
     TurnPage,
 )
-from agentctl_core.web.backend import AgentView
-from agentctl_core.web.sse import frames
+from orberad.web.backend import AgentView
+from orberad.web.sse import frames
 
 TARGET = Path(__file__).resolve().parent.parent / "fixtures" / "core" / "shapes.json"
 SINCE = "2026-01-15T10:00:00Z"

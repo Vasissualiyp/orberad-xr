@@ -1,8 +1,8 @@
 // the rigid carry (grab/grab.js) — pose validity, source picking, dropout holds, src rebase, push. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as GR from '../../src/actl_xr/static/grab/grab.js';
-import { qmul, qrot } from '../../src/actl_xr/static/math/near.js';
+import * as GR from '../../src/orberad_xr/static/grab/grab.js';
+import { qmul, qrot } from '../../src/orberad_xr/static/math/near.js';
 
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 const yawQuat = (a) => [0, Math.sin(a / 2), 0, Math.cos(a / 2)];

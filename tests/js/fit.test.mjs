@@ -3,7 +3,7 @@
 // layout + audit); a module that cannot yet is listed in PENDING or EXEMPT with a reason. A source scan, like panelsize.test.mjs.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
 import { checkCase } from './fitkit.mjs';
 import { groups, groupSource, importGroup } from './groups.mjs';
 
@@ -108,8 +108,8 @@ test('the scan itself: the definition and imports of createPanel do not count, c
 
 // every case also fits when its panel is zoomed out to the minimum (panel.zoomMin 0.5: more text) and, where its kind allows a
 // zoom in (zoom.KIND_MAX), at the kind's largest. Kinds that are not resizable pages (toast, tag, hello, exit, the 20 s hints) never zoom.
-import { ZOOMC, maxFor, KIND_MAX } from '../../src/actl_xr/static/ui/zoom.js';
-import { KINDS } from '../../src/actl_xr/static/ui/panelsize.js';
+import { ZOOMC, maxFor, KIND_MAX } from '../../src/orberad_xr/static/ui/zoom.js';
+import { KINDS } from '../../src/orberad_xr/static/ui/panelsize.js';
 test('every FIT_CASE passes zoomed out (0.5, 0.75) and at the largest zoom its kind allows', async () => {
   const bad = [];
   for (const [f, src] of sources) {

@@ -1,7 +1,7 @@
 // turning a group sphere by its glass, with lagging inner layers. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as W from '../../src/actl_xr/static/grab/spin.js';
+import * as W from '../../src/orberad_xr/static/grab/spin.js';
 
 const near = (a, b, eps, msg = '') => assert.ok(Math.abs(a - b) <= eps, `${msg} ${a} vs ${b}`);
 const angleOf = (q) => 2 * Math.acos(Math.min(1, Math.abs(q[3])));
@@ -85,7 +85,7 @@ test('bounded: a violent hand is capped; reduced motion spins instantly with no 
 });
 
 test('a carried sphere: the agents and the inner cloud trail behind the glass and catch up', async () => {
-  const S = await import('../../src/actl_xr/static/grab/spin.js');
+  const S = await import('../../src/orberad_xr/static/grab/spin.js');
   const tr = S.trailCreate();
   S.trailStep(tr, [0, 1.5, -2], 1 / 90);
   // the shell moves right at 0.4 m/s for 0.5 s

@@ -1,9 +1,9 @@
 // the pure ghost description (carried agent orb/octahedron, harness glyph, state ring; crystal). Node-tested.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ghostSpec } from '../../src/actl_xr/static/scene/ghost.js';
-import { auraOf, harnessCell, glyphCell } from '../../src/actl_xr/static/scene/look.js';
-import { D } from '../../src/actl_xr/static/kernel/dims.js';
+import { ghostSpec } from '../../src/orberad_xr/static/scene/ghost.js';
+import { auraOf, harnessCell, glyphCell } from '../../src/orberad_xr/static/scene/look.js';
+import { D } from '../../src/orberad_xr/static/kernel/dims.js';
 
 const close = (a, b) => assert.ok(Math.abs(a - b) < 1e-12, `${a} != ${b}`);
 

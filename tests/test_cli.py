@@ -1,4 +1,4 @@
-"""`actl xr ...`: what it prints and the one file it writes."""
+"""`orberad xr ...`: what it prints and the one file it writes."""
 
 import argparse
 import base64
@@ -8,11 +8,11 @@ from argparse import Namespace
 from pathlib import Path
 
 import pytest
-from agentctl_core.kernel.errors import ActlError, NotFound
-from agentctl_core.testing import plugins
+from orberad.kernel.errors import OrberadError, NotFound
+from orberad.testing import plugins
 
-from actl_xr import layouts, movesets, probes, rooms, settings, shots
-from actl_xr.cli import Command, open_store
+from orberad_xr import layouts, movesets, probes, rooms, settings, shots
+from orberad_xr.cli import Command, open_store
 from probedata import jpeg, moveset, report, rooms_block
 from roomdata import calib
 
@@ -27,7 +27,7 @@ def run(booted, command, **args):
 
 
 def test_ls_and_show(tmp_path):
-    booted = plugins.boot_with(TREE, home=tmp_path / "actl-home")
+    booted = plugins.boot_with(TREE, home=tmp_path / "orberad-home")
     assert run(booted, "ls") == "no layouts\n"
     made = layouts.create(open_store(booted), "Desk", None, "d1")
     text = run(booted, "ls")
@@ -37,7 +37,7 @@ def test_ls_and_show(tmp_path):
     with pytest.raises(NotFound):
         run(booted, "show", id="x-deadbeef")
     registered = booted.points.get("core.cli", "xr")
-    assert registered.target == "actl_xr.cli:Command"
+    assert registered.target == "orberad_xr.cli:Command"
     assert open_store(booted).path == booted.paths.plugin_state_dir / "xr" / "web-xr.json"
 
 
@@ -56,7 +56,7 @@ def parsed(*argv):
 
 @pytest.fixture
 def booted(tmp_path):
-    return plugins.boot_with(TREE, home=tmp_path / "actl-home")
+    return plugins.boot_with(TREE, home=tmp_path / "orberad-home")
 
 
 def call(booted, *argv, as_json=False):
@@ -243,7 +243,7 @@ def test_shots_list_and_write_the_image_only_with_o(booted, tmp_path, monkeypatc
     assert [p.name for p in here.iterdir()] == ["y.jpg"]
     with pytest.raises(NotFound):
         call(booted, "shot", "nope")
-    with pytest.raises(ActlError):
+    with pytest.raises(OrberadError):
         call(booted, "shot", "last", "-o", str(tmp_path / "no" / "such" / "x.jpg"))
 
 

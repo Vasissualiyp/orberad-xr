@@ -1,10 +1,10 @@
 // align-by-hand math (rigid yaw, manual offsets, frame and object grabs).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
-import { yawQuat } from '../../src/actl_xr/static/math/geom.js';
-import { lineYaw } from '../../src/actl_xr/static/grab/scale.js';
-import * as H from '../../src/actl_xr/static/rooms/hand.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
+import { yawQuat } from '../../src/orberad_xr/static/math/geom.js';
+import { lineYaw } from '../../src/orberad_xr/static/grab/scale.js';
+import * as H from '../../src/orberad_xr/static/rooms/hand.js';
 
 const approx = (a, b, tol = 1e-7) => assert.ok(Math.abs(a - b) <= tol, `${a} !~ ${b} (tol ${tol})`);
 const approxVec = (a, b, tol = 1e-7) => {
@@ -262,7 +262,7 @@ test('delta reports translation cm and yaw deg', () => {
 });
 
 // the near-grab test uses the object's full extent
-import * as RH2 from '../../src/actl_xr/static/rooms/hand.js';
+import * as RH2 from '../../src/orberad_xr/static/rooms/hand.js';
 const BEAM = { min: [-0.02, 0, -0.02], max: [0.02, 2.0, 0.02] };
 test('boxDist: a 2 m beam is as near at 0.2, 1.0 and 1.9 m as at its base, far above or beside it is not', () => {
   for (const y of [0, 0.2, 1.0, 1.9, 2.0])

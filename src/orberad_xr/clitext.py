@@ -1,4 +1,4 @@
-"""What `actl xr` prints. The values come from devices and from files on disk, so nothing reaches
+"""What `orberad xr` prints. The values come from devices and from files on disk, so nothing reaches
 the terminal with its control characters.
 """
 
@@ -7,7 +7,7 @@ from __future__ import annotations
 import json
 import re
 
-from actl_xr.probes import REPORT_KEYS
+from orberad_xr.probes import REPORT_KEYS
 
 # control characters (C0, C1, DEL), line and paragraph separators, direction overrides, surrogates
 _UNSAFE = r"\x7f-\x9f\u2028\u2029\u202a-\u202e\u2066-\u2069\ud800-\udfff"

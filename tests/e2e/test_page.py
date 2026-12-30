@@ -7,7 +7,7 @@ import base64
 import json
 
 import pytest
-from agentctl_core.testing import browser
+from orberad.testing import browser
 
 pytestmark = pytest.mark.e2e
 
@@ -59,8 +59,8 @@ def test_the_start_page(server, open_page, shots, role, size):
     page = open_page(server, "/x/xr/", role=role, viewport=SIZES[size])
     start_page(page)
     page.screenshot(path=shots / f"start-{size}-{role}.png", full_page=True)
-    assert page.title() == "actl headset"
-    assert page.locator("h1").inner_text() == "actl headset"
+    assert page.title() == "orberad headset"
+    assert page.locator("h1").inner_text() == "orberad headset"
     assert page.get_by_test_id("xr-row-webgl2").inner_text().endswith("yes")
     assert page.get_by_test_id("xr-preview").is_enabled()
     # no plugin of the fixture server asks for the microphone, so the page may not use it

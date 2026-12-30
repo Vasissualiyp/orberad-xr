@@ -1,13 +1,13 @@
 // session init, AR probe helpers, probe block, room API and Room block default selection.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { roomApi } from '../../src/actl_xr/static/rooms/net.js';
-import { defaultRoom } from '../../src/actl_xr/static/rooms/pick.js';
+import { roomApi } from '../../src/orberad_xr/static/rooms/net.js';
+import { defaultRoom } from '../../src/orberad_xr/static/rooms/pick.js';
 
 const probe = Object.assign(
   {},
-  await import('../../src/actl_xr/static/rooms/probe.js'),
-  await import('../../src/actl_xr/static/rooms/probesession.js'),
+  await import('../../src/orberad_xr/static/rooms/probe.js'),
+  await import('../../src/orberad_xr/static/rooms/probesession.js'),
 );
 
 const API_KEYS = [

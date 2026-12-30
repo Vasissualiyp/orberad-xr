@@ -2,7 +2,7 @@
 // Run: node tests/js/gen/scene.mjs (the golden test also calls it when the file is missing).
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { sceneModel } from '../../../src/actl_xr/static/fleet/model.js';
+import { sceneModel } from '../../../src/orberad_xr/static/fleet/model.js';
 
 const card = (over) => ({
   host: 'box1',

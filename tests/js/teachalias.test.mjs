@@ -1,8 +1,8 @@
 // Teach buttons never refuses; aliases are real (X, Y and B can be one physical button).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { assignPhys, resolve, physMap } from '../../src/actl_xr/static/input/logical.js';
-import * as D from '../../src/actl_xr/static/debug/tools.js';
+import { assignPhys, resolve, physMap } from '../../src/orberad_xr/static/input/logical.js';
+import * as D from '../../src/orberad_xr/static/debug/tools.js';
 import { SAMPLE_TABLES as ST } from './fixtures/tables.mjs';
 
 test('a source another button already has is kept as an alias and reported as "also pressed"', () => {

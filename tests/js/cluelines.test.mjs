@@ -1,9 +1,9 @@
 // the clue cluster is a true square; clue lines are always drawn, finite, never culled, for any clue position within range.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as C from '../../src/actl_xr/static/ctl/clues.js';
-import * as P from '../../src/actl_xr/static/input/cluepos.js';
-import { TUNE, apply } from '../../src/actl_xr/static/tuning/tune.js';
+import * as C from '../../src/orberad_xr/static/ctl/clues.js';
+import * as P from '../../src/orberad_xr/static/input/cluepos.js';
+import { TUNE, apply } from '../../src/orberad_xr/static/tuning/tune.js';
 
 const d = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 const dot = (a, b, c) =>

@@ -7,11 +7,11 @@ import subprocess
 from pathlib import Path
 
 import pytest
-from agentctl_core.testing import plugins
-from agentctl_core.testing.web import pair
+from orberad.testing import plugins
+from orberad.testing.web import pair
 
 TREE = Path(__file__).resolve().parents[1]
-NET = TREE / "src/actl_xr/static/kernel/net.js"
+NET = TREE / "src/orberad_xr/static/kernel/net.js"
 
 # Runs api[name](...args) of net.js with the cookie, origin and token of a paired client.
 # `meanwhile` is a group operation of somebody else that lands just before the first write.
@@ -32,7 +32,7 @@ globalThis.fetch = async (path, o = {}) => {
   return real(url + path, { ...o, headers: { ...o.headers, ...headers } });
 };
 const N = await import(net);
-N.init({ csrf: headers['x-actl-csrf'] });
+N.init({ csrf: headers['x-orberad-csrf'] });
 let out;
 try {
   out = { status: 200, value: await N.api[name](...args) };
@@ -45,7 +45,7 @@ console.log(JSON.stringify({ ...out, sent }));
 
 @pytest.fixture
 def server(tmp_path):
-    with plugins.fixture_server(TREE, home=tmp_path / "actl-home") as running:
+    with plugins.fixture_server(TREE, home=tmp_path / "orberad-home") as running:
         yield running
 
 

@@ -5,10 +5,10 @@ import json
 from pathlib import Path
 
 import pytest
-from agentctl_core.testing import plugins
-from agentctl_core.testing.web import pair
+from orberad.testing import plugins
+from orberad.testing.web import pair
 
-from actl_xr import movesets, probes, shots
+from orberad_xr import movesets, probes, shots
 from probedata import jpeg, moveset, report
 
 TREE = Path(__file__).resolve().parents[1]
@@ -18,7 +18,7 @@ SHOT = {"id": "web1made", "name": "blue kettle", "image": base64.b64encode(jpeg(
 
 @pytest.fixture
 def home(tmp_path):
-    return tmp_path / "actl-home"
+    return tmp_path / "orberad-home"
 
 
 @pytest.fixture
@@ -156,7 +156,7 @@ def test_a_broken_state_folder_does_not_break_the_listing(server, home):
 
 
 def test_the_keep_settings_count(tmp_path):
-    home = tmp_path / "actl-home"
+    home = tmp_path / "orberad-home"
     plugins.home_with(TREE, home)
     named = next(home.rglob("10-plugins.toml"))
     (named.parent / "20-xr.toml").write_text("[plugins.xr]\nprobes_keep = 2\nshots_keep = 1\n")

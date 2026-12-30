@@ -1,6 +1,6 @@
 """Made-up rooms for the room tests: every name, point and number is built here."""
 
-from actl_xr import rooms
+from orberad_xr import rooms
 
 STAMP = "2030-01-02T03:04:00Z"
 LATER = "2030-01-02T03:30:00Z"

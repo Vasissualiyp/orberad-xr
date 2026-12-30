@@ -9,10 +9,10 @@ import copy as _copy
 import json
 import secrets
 
-from agentctl_core.kernel.store import JsonStore
+from orberad.kernel.store import JsonStore
 
-from actl_xr.layouts import MAX_DEVICE_ENTRIES, _dev, _norm_name
-from actl_xr.roomfields import (
+from orberad_xr.layouts import MAX_DEVICE_ENTRIES, _dev, _norm_name
+from orberad_xr.roomfields import (
     HANDLE_RE,
     PRESET_ID_RE,
     _norm_room_aligned,
@@ -25,8 +25,8 @@ from actl_xr.roomfields import (
     _norm_room_presets,
     _norm_room_tests,
 )
-from actl_xr.roomobjects import _norm_room_objects
-from actl_xr.store import LAYOUT_ID_RE, LIMITS, ROOM_ID_RE, XrError, _stamp, _write, load
+from orberad_xr.roomobjects import _norm_room_objects
+from orberad_xr.store import LAYOUT_ID_RE, LIMITS, ROOM_ID_RE, XrError, _stamp, _write, load
 
 TRAVEL = "travel"
 ROOM_KEYS = (

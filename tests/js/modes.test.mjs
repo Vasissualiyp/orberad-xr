@@ -2,8 +2,8 @@
 // misbehaves.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as M from '../../src/actl_xr/static/kinds/modes.js';
-import * as points from '../../src/actl_xr/static/kernel/points.js';
+import * as M from '../../src/orberad_xr/static/kinds/modes.js';
+import * as points from '../../src/orberad_xr/static/kernel/points.js';
 import { sample } from './samplekind.mjs';
 
 function garden(over = {}) {

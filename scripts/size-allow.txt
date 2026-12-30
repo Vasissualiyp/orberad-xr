@@ -1,14 +1,14 @@
 # the panel handle: one object, built by one function (panelHandle)
-src/actl_xr/static/ui/panelhandle.js 610
+src/orberad_xr/static/ui/panelhandle.js 610
 # one update function of the scene (update): the whole model goes into the instance buffers in one pass
-src/actl_xr/static/scene/update.js 650
+src/orberad_xr/static/scene/update.js 650
 # the input state machine: one pure step function over the hand, trigger and grip events, with its rule helpers
-src/actl_xr/static/input/input.js 610
+src/orberad_xr/static/input/input.js 610
 # the Tuning table: one row per adjustable key, data only
-src/actl_xr/static/tuning/rows.js 650
+src/orberad_xr/static/tuning/rows.js 650
 # the controller's one result object (the page's handle and the test hooks), built by one function (controllerApi)
-src/actl_xr/static/ctl/api.js 830
+src/orberad_xr/static/ctl/api.js 830
 # the room tools of a tracked hand: one object with its panel, its drag state and their tests' hooks
-src/actl_xr/static/rooms/handctl.js 615
+src/orberad_xr/static/rooms/handctl.js 615
 # the calibration wizard: one pure step function over its events
-src/actl_xr/static/rooms/wiz.js 610
+src/orberad_xr/static/rooms/wiz.js 610

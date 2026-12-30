@@ -3,18 +3,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { measure, checkCase } from './fitkit.mjs';
-import { audit as UI_audit } from '../../src/actl_xr/static/ui/audit.js';
-import { layout } from '../../src/actl_xr/static/ui/ui.js';
-import * as T from '../../src/actl_xr/static/ui/theme.js';
-import * as M0 from '../../src/actl_xr/static/rooms/menu.js';
-import * as M1 from '../../src/actl_xr/static/rooms/menuroom.js';
-import * as M2 from '../../src/actl_xr/static/rooms/menuwiz.js';
-import * as M3 from '../../src/actl_xr/static/rooms/menupoints.js';
-import * as M4 from '../../src/actl_xr/static/rooms/menuobjects.js';
-import * as M5 from '../../src/actl_xr/static/rooms/menufit.js';
+import { audit as UI_audit } from '../../src/orberad_xr/static/ui/audit.js';
+import { layout } from '../../src/orberad_xr/static/ui/ui.js';
+import * as T from '../../src/orberad_xr/static/ui/theme.js';
+import * as M0 from '../../src/orberad_xr/static/rooms/menu.js';
+import * as M1 from '../../src/orberad_xr/static/rooms/menuroom.js';
+import * as M2 from '../../src/orberad_xr/static/rooms/menuwiz.js';
+import * as M3 from '../../src/orberad_xr/static/rooms/menupoints.js';
+import * as M4 from '../../src/orberad_xr/static/rooms/menuobjects.js';
+import * as M5 from '../../src/orberad_xr/static/rooms/menufit.js';
 const M = Object.assign({}, M0, M1, M2, M3, M4, M5);
-import * as H from '../../src/actl_xr/static/rooms/handctl.js';
-import * as A from '../../src/actl_xr/static/rooms/approx.js';
+import * as H from '../../src/orberad_xr/static/rooms/handctl.js';
+import * as A from '../../src/orberad_xr/static/rooms/approx.js';
 
 const audit = (spec, kind, H_) =>
   UI_audit(layout(spec, { W: 1024, H: H_, kind, measure }), { W: 1024, H: H_, kind });
@@ -412,7 +412,7 @@ test('the wizard: the primary Confirm button, the Preset row, and the Presets en
 });
 
 test('obj-debug on the Objects and Test pages, label follows the flag, disabled with no objects', async () => {
-  const M = await import('../../src/actl_xr/static/rooms/menuobjects.js');
+  const M = await import('../../src/orberad_xr/static/rooms/menuobjects.js');
   const ids = (spec) => [].concat(...(spec.buttons || []).map((b) => b.id));
   const find = (spec, id) => (spec.buttons || []).find((b) => b.id === id);
   const objs = [{ id: 'o1', n: 1, kind: 'cube', ref: true }];

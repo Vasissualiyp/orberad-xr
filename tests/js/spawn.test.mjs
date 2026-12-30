@@ -1,7 +1,7 @@
 // a shown panel turns about the head until it overlaps no open window
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as S from '../../src/actl_xr/static/ui/spawn.js';
+import * as S from '../../src/orberad_xr/static/ui/spawn.js';
 
 const head = [0, 1.6, 0];
 // atHead(head, yawDeg, dist, dy): + yaw = to the LEFT (the menu's 35 degrees left)

@@ -1,7 +1,7 @@
 // The hand binder. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { bindHands, sideOf, bindLine } from '../../src/actl_xr/static/input/bind.js';
+import { bindHands, sideOf, bindLine } from '../../src/orberad_xr/static/input/bind.js';
 
 const HEAD = { pos: [0, 1.6, 0], yaw: 0 };
 const L = { name: 'left-ctrl' },
@@ -85,7 +85,7 @@ test('null sources and a source swapped in mid-session', () => {
 });
 
 // The Exit pill follows only the source's OWN handedness; fallbacks never count.
-import { wristSlot } from '../../src/actl_xr/static/input/bind.js';
+import { wristSlot } from '../../src/orberad_xr/static/input/bind.js';
 
 test('wristSlot takes a live source whose own handedness is want, never a fallback slot', () => {
   // the left source is missing for a period: never slot 1 (the right controller)
@@ -155,7 +155,7 @@ test('wristSlot takes a live source whose own handedness is want, never a fallba
   });
 });
 
-import { wristHold, wristPlace, WRIST_GRACE_MS } from '../../src/actl_xr/static/input/bind.js';
+import { wristHold, wristPlace, WRIST_GRACE_MS } from '../../src/orberad_xr/static/input/bind.js';
 
 // a sequence of source lists (reorder, dropout, handedness 'none', hand<->controller) through wristSlot + wristHold
 test('the pill slot holds through a one-frame dropout, detaches after the grace and reattaches', () => {
@@ -224,7 +224,7 @@ test('wristPlace holds the last pose, is lost after the grace, view before the f
   assert.deepEqual(wristPlace(st, true, [4, 5, 6], 5000), { mode: 'live', pos: [4, 5, 6] });
 });
 
-import { wristShow, bindHands as bindH } from '../../src/actl_xr/static/input/bind.js';
+import { wristShow, bindHands as bindH } from '../../src/orberad_xr/static/input/bind.js';
 
 test('the pill is never hidden: lost and never-attached both draw it in the view spot', () => {
   assert.deepEqual(wristShow('live'), { visible: true, spot: 'wrist' });
@@ -330,7 +330,7 @@ test('on a headset-like source list over 10 s the pill is visible every frame an
 // the new RIGHT controller slot 0 before either reports a handedness or a pose. The slot-order guess must not make it 'left' for the
 // pill (the bound fallback put the Exit pill on the right controller until the 5 s tick), nor be remembered as sticky; once the
 // handedness arrives in place the next bind (bindKey changed) puts every hand back on its own controller.
-import { bindKey } from '../../src/actl_xr/static/input/bind.js';
+import { bindKey } from '../../src/orberad_xr/static/input/bind.js';
 test('new sources in swapped slots without handedness: no trusted guess, the pill never on the right controller', () => {
   const L0 = { n: 'L0' },
     R0 = { n: 'R0' },

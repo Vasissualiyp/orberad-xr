@@ -1,8 +1,8 @@
 // the floating button clues module (pure parts).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as C from '../../src/actl_xr/static/ctl/clues.js';
-import { physMap, AGENT_TABLE } from '../../src/actl_xr/static/input/logical.js';
+import * as C from '../../src/orberad_xr/static/ctl/clues.js';
+import { physMap, AGENT_TABLE } from '../../src/orberad_xr/static/input/logical.js';
 import { SAMPLE_TABLES as ST } from './fixtures/tables.mjs';
 
 const LABELS = Object.freeze({

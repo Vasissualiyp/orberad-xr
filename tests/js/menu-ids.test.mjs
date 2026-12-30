@@ -3,12 +3,12 @@
 // what is new. The retired pure ones are checked here.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ID_TABLE, roomPromptSpec, exitSpec } from '../../src/actl_xr/static/menu/fit.js';
-import { menuSpec } from '../../src/actl_xr/static/menu/menu.js';
-import { debugSpec } from '../../src/actl_xr/static/menu/debug.js';
-import { tuneSpec, topicsPage, tunePress } from '../../src/actl_xr/static/menu/tuning.js';
-import { SHOTS_CFG, setsPage } from '../../src/actl_xr/static/menu/movesets.js';
-import { TUNE } from '../../src/actl_xr/static/tuning/tune.js';
+import { ID_TABLE, roomPromptSpec, exitSpec } from '../../src/orberad_xr/static/menu/fit.js';
+import { menuSpec } from '../../src/orberad_xr/static/menu/menu.js';
+import { debugSpec } from '../../src/orberad_xr/static/menu/debug.js';
+import { tuneSpec, topicsPage, tunePress } from '../../src/orberad_xr/static/menu/tuning.js';
+import { SHOTS_CFG, setsPage } from '../../src/orberad_xr/static/menu/movesets.js';
+import { TUNE } from '../../src/orberad_xr/static/tuning/tune.js';
 import { measure } from './fitkit.mjs';
 
 const ids = (spec) => spec.buttons.map((b) => b.id);

@@ -1,7 +1,7 @@
 """Browser tests: a server with the plugin, on the fixture fleet or a real one.
 
 The page draws with WebGL, so the browser is launched here: Chromium without a graphics card draws
-with SwiftShader. Sizes and the console watch come from `agentctl_core.testing.browser`.
+with SwiftShader. Sizes and the console watch come from `orberad.testing.browser`.
 """
 
 import os
@@ -11,16 +11,16 @@ import pytest
 
 sync_api = pytest.importorskip("playwright.sync_api")
 
-from agentctl_core.auth.pairing import Pairing  # noqa: E402
-from agentctl_core.kernel.paths import Paths  # noqa: E402
-from agentctl_core.testing import browser, plugins, web  # noqa: E402
-from agentctl_core.web.cmd import new_pairing  # noqa: E402
+from orberad.auth.pairing import Pairing  # noqa: E402
+from orberad.kernel.paths import Paths  # noqa: E402
+from orberad.testing import browser, plugins, web  # noqa: E402
+from orberad.web.cmd import new_pairing  # noqa: E402
 
 from e2e import xrtime  # noqa: E402
 from e2e.roomkit import App  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-NO_BROWSERS = "PLAYWRIGHT_BROWSERS_PATH is unset: run them in nix develop of agentctl-core"
+NO_BROWSERS = "PLAYWRIGHT_BROWSERS_PATH is unset: run them in nix develop of orberad"
 # WebGL2 without a graphics card: ANGLE on SwiftShader, which current Chromium wants allowed by name
 WEBGL_ARGS = [
     "--use-gl=angle",
@@ -46,7 +46,7 @@ def shots(tmp_path: Path) -> Path:
 @pytest.fixture
 def plugin_env(tmp_path: Path) -> dict[str, str]:
     """The environment of a server that has this tree as a plugin."""
-    return {"ACTL_HOME": str(plugins.home_with(ROOT, tmp_path / "actl-home"))}
+    return {"ORBERAD_HOME": str(plugins.home_with(ROOT, tmp_path / "orberad-home"))}
 
 
 @pytest.fixture

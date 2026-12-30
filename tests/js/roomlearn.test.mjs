@@ -1,12 +1,12 @@
 // smart learning for the two-point alignment: estimator, wizard flow, storage op.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as L from '../../src/actl_xr/static/rooms/learn.js';
-import { step } from '../../src/actl_xr/static/rooms/wiz.js';
-import { initial } from '../../src/actl_xr/static/rooms/wizsolve.js';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
-import * as S from '../../src/actl_xr/static/rooms/store.js';
-import { yawQuat } from '../../src/actl_xr/static/math/geom.js';
+import * as L from '../../src/orberad_xr/static/rooms/learn.js';
+import { step } from '../../src/orberad_xr/static/rooms/wiz.js';
+import { initial } from '../../src/orberad_xr/static/rooms/wizsolve.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
+import * as S from '../../src/orberad_xr/static/rooms/store.js';
+import { yawQuat } from '../../src/orberad_xr/static/math/geom.js';
 import { bench } from './gen/rooms.mjs';
 
 const smp = (d, at = '2030-01-01T00:00:00Z') => ({ d, pair: [0, 1], at });

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The glyph-width table for the node fit tests (tests/js/fixtures/xrglyphs.json).
 
-Opens about:blank in Playwright's Chromium (`nix develop` of agentctl-core), measures every char of
+Opens about:blank in Playwright's Chromium (`nix develop` of orberad), measures every char of
 the table with a 2D canvas in the exact `FONT.family` / `FONT.mono` stacks of ui/text.js and writes
 the advance of each char at 100 px per weight.
 
@@ -23,7 +23,7 @@ EXTRA = "…·›‹×−°✓★⇢—’◎○⚠●◉✕⏸▶"
 
 
 def stacks():
-    src = (ROOT / "src" / "actl_xr" / "static" / "ui" / "text.js").read_text(encoding="utf-8")
+    src = (ROOT / "src" / "orberad_xr" / "static" / "ui" / "text.js").read_text(encoding="utf-8")
     fam = re.search(r"family:\s*'([^']+)'", src).group(1)
     mono = re.search(r"mono:\s*'([^']+)'", src).group(1)
     return fam, mono

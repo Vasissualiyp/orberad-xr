@@ -10,10 +10,10 @@ from __future__ import annotations
 import json
 from collections.abc import Mapping
 
-from agentctl_core.kernel.store import JsonStore
+from orberad.kernel.store import JsonStore
 
-from actl_xr.layouts import MAX_DEVICE_ENTRIES, _dev
-from actl_xr.store import XrError, _num, _rounded, _write, load
+from orberad_xr.layouts import MAX_DEVICE_ENTRIES, _dev
+from orberad_xr.store import XrError, _num, _rounded, _write, load
 
 TUNING = {
     "alyx.coneDeg": (5, 60),

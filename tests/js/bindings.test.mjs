@@ -10,7 +10,7 @@ import {
   resolve,
   aliasLines,
   teachPrompt,
-} from '../../src/actl_xr/static/input/logical.js';
+} from '../../src/orberad_xr/static/input/logical.js';
 import { SAMPLE_TABLES as ST } from './fixtures/tables.mjs';
 const TABLES = { ...MODE_TABLES, ...ST };
 
@@ -181,8 +181,8 @@ test('resolve honours a taught map and skipped (null) logical buttons', () => {
 });
 
 test('Debug > Tools shows the Teach buttons walkthrough (prompt, highlighted controller cell, Skip, Reset)', async () => {
-  const D = await import('../../src/actl_xr/static/debug/tools.js');
-  const UI = await import('../../src/actl_xr/static/ui/audit.js');
+  const D = await import('../../src/orberad_xr/static/debug/tools.js');
+  const UI = await import('../../src/orberad_xr/static/ui/audit.js');
   const { measure } = await import('./fitkit.mjs');
   const s = D.toolsPage(
     {

@@ -1,12 +1,12 @@
 // The agent grab padding and one target for grip and highlight; the throw is a parabola; the stick on a held point. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { grabTarget } from '../../src/actl_xr/static/input/rules.js';
-import { userSpace } from '../../src/actl_xr/static/math/geom.js';
-import * as N from '../../src/actl_xr/static/math/near.js';
+import { grabTarget } from '../../src/orberad_xr/static/input/rules.js';
+import { userSpace } from '../../src/orberad_xr/static/math/geom.js';
+import * as N from '../../src/orberad_xr/static/math/near.js';
 const NN = N;
-import * as P from '../../src/actl_xr/static/fleet/phys.js';
-import * as I from '../../src/actl_xr/static/input/input.js';
+import * as P from '../../src/orberad_xr/static/fleet/phys.js';
+import * as I from '../../src/orberad_xr/static/input/input.js';
 
 // these numbers are a throw at launch x 1; PHYS.throwForce defaults to 1.25
 P.PHYS.throwForce = 1;
@@ -335,8 +335,8 @@ test('a throw aimed beside the far spheres brakes at their distance; nothing fli
 });
 
 // ---- the stick on a held point ------------------------------------------------------------------------------------------
-import * as RM from '../../src/actl_xr/static/rooms/math.js';
-import { POINTSTICK } from '../../src/actl_xr/static/kernel/dims.js';
+import * as RM from '../../src/orberad_xr/static/rooms/math.js';
+import { POINTSTICK } from '../../src/orberad_xr/static/kernel/dims.js';
 
 test('the stick on a held calibration point: dead zone, distance-scaled speed, 1 cm steps with the trigger, clamp, invert', () => {
   assert.deepEqual(POINTSTICK, {

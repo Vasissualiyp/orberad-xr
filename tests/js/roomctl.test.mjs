@@ -2,10 +2,10 @@
 // and what only the controller calls of them, also when they throw, answer nonsense or are async.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { contribute, reset } from '../../src/actl_xr/static/kernel/points.js';
-import * as modes from '../../src/actl_xr/static/kinds/modes.js';
-import { attachRooms } from '../../src/actl_xr/static/rooms/ctl.js';
-import { debugObjs } from '../../src/actl_xr/static/rooms/ctlviews.js';
+import { contribute, reset } from '../../src/orberad_xr/static/kernel/points.js';
+import * as modes from '../../src/orberad_xr/static/kinds/modes.js';
+import { attachRooms } from '../../src/orberad_xr/static/rooms/ctl.js';
+import { debugObjs } from '../../src/orberad_xr/static/rooms/ctlviews.js';
 import { sample } from './samplekind.mjs';
 
 // a stand-in for the canvas and three.js: any property, call or `new` gives another one

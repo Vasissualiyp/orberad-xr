@@ -8,9 +8,9 @@ import { register } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 
-const STATIC = fileURLToPath(new URL('../../src/actl_xr/static/', import.meta.url));
+const STATIC = fileURLToPath(new URL('../../src/orberad_xr/static/', import.meta.url));
 const ENTRY = ['page/main.js', 'xr.js'];
-// `@actl/sdk` as the import map of the page gives it: startPage records its call and runs `before`
+// `@orberad/sdk` as the import map of the page gives it: startPage records its call and runs `before`
 const SDK = `export async function startPage(options) {
   globalThis.started.push(options);
   const defined = [];
@@ -19,7 +19,7 @@ const SDK = `export async function startPage(options) {
   return { session: null, failed: [] };
 }`;
 const HOOKS = `export async function resolve(specifier, context, next) {
-  if (specifier === '@actl/sdk')
+  if (specifier === '@orberad/sdk')
     return { url: ${JSON.stringify('data:text/javascript,' + encodeURIComponent(SDK))}, shortCircuit: true };
   return next(specifier, context);
 }`;

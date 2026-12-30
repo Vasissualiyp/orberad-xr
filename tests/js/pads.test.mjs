@@ -1,7 +1,7 @@
 // The gamepad snapshot of the probe report.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as G from '../../src/actl_xr/static/input/pads.js';
+import * as G from '../../src/orberad_xr/static/input/pads.js';
 
 test('gamepad snapshot is plain facts', () => {
   const s = G.snapshot({

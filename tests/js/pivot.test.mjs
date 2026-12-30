@@ -1,7 +1,7 @@
 // controller tip pivot calibration (least squares over the tip offset) and resolveTip with TIPCAL.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as R from '../../src/actl_xr/static/rooms/math.js';
+import * as R from '../../src/orberad_xr/static/rooms/math.js';
 
 const qrot = (q, v) => {
   const [x, y, z, w] = q;

@@ -1,7 +1,7 @@
 // Headset look: state -> aura, glyph cells, ambient motion, picking priority, lite-mode switch. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as K from '../../src/actl_xr/static/scene/look.js';
+import * as K from '../../src/orberad_xr/static/scene/look.js';
 
 const near = (a, b, eps = 1e-9, msg) =>
   assert.ok(Math.abs(a - b) <= eps, `${msg || ''} ${a} vs ${b}`);

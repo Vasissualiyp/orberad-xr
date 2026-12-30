@@ -1,7 +1,7 @@
 // Continuity glide seeds and critically damped decay. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as XC from '../../src/actl_xr/static/math/cont.js';
+import * as XC from '../../src/orberad_xr/static/math/cont.js';
 
 const near = (a, b, eps = 1e-9) => assert.ok(Math.abs(a - b) <= eps, `${a} vs ${b}`);
 const len = (v) => Math.hypot(v[0], v[1], v[2]);

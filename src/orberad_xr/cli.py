@@ -1,4 +1,4 @@
-"""`actl xr ...`: the saved headset layouts and rooms of this machine, and what the headset sent
+"""`orberad xr ...`: the saved headset layouts and rooms of this machine, and what the headset sent
 (probe reports, recorded movesets and screenshots). Nothing is changed; a file is written only
 with -o.
 """
@@ -11,11 +11,11 @@ import os
 from pathlib import Path
 from typing import TextIO
 
-from agentctl_core.kernel.errors import ActlError, NotFound
-from agentctl_core.kernel.store import JsonStore
+from orberad.kernel.errors import OrberadError, NotFound
+from orberad.kernel.store import JsonStore
 
-from actl_xr import movesets, probes, rooms, settings, shots, store
-from actl_xr.clitext import as_json, clean, probes_text
+from orberad_xr import movesets, probes, rooms, settings, shots, store
+from orberad_xr.clitext import as_json, clean, probes_text
 
 
 def open_store(booted) -> JsonStore:
@@ -180,7 +180,7 @@ def _write_image(source: Path, target: str) -> None:
             os.fchmod(f.fileno(), 0o600)
             f.write(data)
     except OSError as exc:
-        raise ActlError(f"cannot write the picture: {exc.strerror}") from None
+        raise OrberadError(f"cannot write the picture: {exc.strerror}") from None
 
 
 def _shot(booted, ref: str, out: str | None, json_out: bool) -> str:

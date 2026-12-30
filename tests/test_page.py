@@ -4,18 +4,18 @@ import json
 import re
 from pathlib import Path
 
-from agentctl_core.testing import plugins
+from orberad.testing import plugins
 
 TREE = Path(__file__).resolve().parents[1]
 
 
 def test_the_page_carries_the_listing_and_may_start_a_session(tmp_path):
-    with plugins.fixture_server(TREE, home=tmp_path / "actl-home") as server:
+    with plugins.fixture_server(TREE, home=tmp_path / "orberad-home") as server:
         reply = server.session.get("/x/xr/")
     assert reply.status == 200
     assert "xr-spatial-tracking=(self)" in reply.headers["permissions-policy"]
     html = reply.body.decode()
-    assert "<title>actl headset</title>" in html
+    assert "<title>orberad headset</title>" in html
     boot = json.loads(re.search(r'id="boot"[^>]*>(.*?)</script>', html, re.S).group(1))
     assert boot["xr"]["on"] is True and boot["xr"]["ro"] is False
     assert boot["xr"]["layout"]["name"] == "Main"
@@ -27,7 +27,7 @@ def test_the_page_carries_the_listing_and_may_start_a_session(tmp_path):
 
 
 def test_the_main_app_loads_the_entry_of_the_headset(tmp_path):
-    with plugins.fixture_server(TREE, home=tmp_path / "actl-home") as server:
+    with plugins.fixture_server(TREE, home=tmp_path / "orberad-home") as server:
         html = server.session.get("/app/agents").body.decode()
     assert re.search(r"/x/xr/app\.js", html)
     assert "xr.css" not in html

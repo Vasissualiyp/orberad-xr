@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { roomHint, roomPromptStep } from '../../src/actl_xr/static/rooms/prompt.js';
+import { roomHint, roomPromptStep } from '../../src/orberad_xr/static/rooms/prompt.js';
 
 const room = (extra = {}) => ({ id: 'r', name: 'Sample', calib: { points: [{}, {}] }, ...extra });
 const NOW = Date.parse('2026-01-04T12:00:00Z');

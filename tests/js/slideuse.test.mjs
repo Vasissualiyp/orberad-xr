@@ -1,8 +1,8 @@
 // the clue position sliders follow the ray smoothly: no jump at the press, tremor filtered, one save at the release.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as PN from '../../src/actl_xr/static/debug/cluepanel.js';
-import { apply } from '../../src/actl_xr/static/tuning/tune.js';
+import * as PN from '../../src/orberad_xr/static/debug/cluepanel.js';
+import { apply } from '../../src/orberad_xr/static/tuning/tune.js';
 
 function setup(startVal = 0.02) {
   const values = { 'cp.left.trig.x': startVal };

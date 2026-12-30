@@ -2,12 +2,12 @@
 // leaves it as it is in every write.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as THREE from '../../src/actl_xr/static/vendor/three.module.min.js';
-import { createKindsHost, isKnownKind } from '../../src/actl_xr/static/kinds/kinds.js';
-import { attachHand } from '../../src/actl_xr/static/rooms/handctl.js';
-import { createRoomLayer } from '../../src/actl_xr/static/rooms/layer.js';
-import { objectsPageSpec, testPageSpec } from '../../src/actl_xr/static/rooms/menuobjects.js';
-import { roomOp } from '../../src/actl_xr/static/rooms/store.js';
+import * as THREE from '../../src/orberad_xr/static/vendor/three.module.min.js';
+import { createKindsHost, isKnownKind } from '../../src/orberad_xr/static/kinds/kinds.js';
+import { attachHand } from '../../src/orberad_xr/static/rooms/handctl.js';
+import { createRoomLayer } from '../../src/orberad_xr/static/rooms/layer.js';
+import { objectsPageSpec, testPageSpec } from '../../src/orberad_xr/static/rooms/menuobjects.js';
+import { roomOp } from '../../src/orberad_xr/static/rooms/store.js';
 
 const row = (id, n, kind, more = {}) => ({
   id,

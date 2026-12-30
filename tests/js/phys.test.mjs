@@ -1,7 +1,7 @@
 // zero gravity with viscosity. No DOM; node:test.
 import test, { describe, before, after } from 'node:test';
 import assert from 'node:assert/strict';
-import * as P from '../../src/actl_xr/static/fleet/phys.js';
+import * as P from '../../src/orberad_xr/static/fleet/phys.js';
 
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
 

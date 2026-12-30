@@ -1,7 +1,7 @@
 // the per-frame upload gate.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as U from '../../src/actl_xr/static/ui/upload.js';
+import * as U from '../../src/orberad_xr/static/ui/upload.js';
 
 // NB: this file runs in its own process: the first test sees the gate before any frame() call
 test('before the scene calls frame() the gate grants everything (nothing manages it yet)', () => {

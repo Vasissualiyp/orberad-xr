@@ -25,8 +25,8 @@ function anything(own = {}) {
 const context2d = () => anything({ measureText: (t) => ({ width: String(t).length * 10 }) });
 globalThis.document = { createElement: () => anything({ getContext: context2d }) };
 
-const { openChat } = await import('../../src/actl_xr/static/chat/chat.js');
-const { NetError } = await import('../../src/actl_xr/static/kernel/net.js');
+const { openChat } = await import('../../src/orberad_xr/static/chat/chat.js');
+const { NetError } = await import('../../src/orberad_xr/static/kernel/net.js');
 
 const SINCE = '2026-01-01T00:00:00Z';
 const card = (over = {}) => ({

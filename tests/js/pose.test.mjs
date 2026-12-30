@@ -1,7 +1,7 @@
 // Poses read straight from the XRFrame matrices. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { poseFromMatrix, framePose, pureHand } from '../../src/actl_xr/static/math/pose.js';
+import { poseFromMatrix, framePose, pureHand } from '../../src/orberad_xr/static/math/pose.js';
 
 const near = (a, b, eps, what) => {
   for (let i = 0; i < a.length; i++)

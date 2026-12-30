@@ -1,6 +1,6 @@
 // Starts the headset page: the start page's markup in core's empty #app, core's start-up (the session,
 // the plugins of this page and their points), then boot().
-import { startPage } from '@actl/sdk';
+import { startPage } from '@orberad/sdk';
 import { bindSdk, defineOn } from '../kernel/points.js';
 import { boot, setMsg } from './boot.js';
 
@@ -21,7 +21,7 @@ export function buildPage(host) {
     el(
       'main',
       { id: 'xr-start' },
-      el('h1', {}, 'actl headset'),
+      el('h1', {}, 'orberad headset'),
       el('table', { id: 'xr-probe' }),
       el('div', { id: 'xr-layouts' }),
       el('div', { id: 'xr-rooms' }),

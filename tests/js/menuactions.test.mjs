@@ -1,9 +1,9 @@
 // The places other plugins fill: menu pages and buttons in the main menu, buttons on Debug > Tools.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { contribute, reset } from '../../src/actl_xr/static/kernel/points.js';
-import { createMenu, menuSpec } from '../../src/actl_xr/static/menu/menu.js';
-import { createTools } from '../../src/actl_xr/static/debug/tools.js';
+import { contribute, reset } from '../../src/orberad_xr/static/kernel/points.js';
+import { createMenu, menuSpec } from '../../src/orberad_xr/static/menu/menu.js';
+import { createTools } from '../../src/orberad_xr/static/debug/tools.js';
 import { measure } from './fitkit.mjs';
 
 // a stand-in for the canvas and three.js: any property, call or `new` gives another one

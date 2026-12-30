@@ -9,9 +9,9 @@ import {
   createLimiter,
   createHaptics,
   METHODS,
-} from '../../src/actl_xr/static/input/haptic.js';
-import { playOn, actuatorOf, methodsOf } from '../../src/actl_xr/static/input/actuator.js';
-import { TUNE } from '../../src/actl_xr/static/tuning/tune.js';
+} from '../../src/orberad_xr/static/input/haptic.js';
+import { playOn, actuatorOf, methodsOf } from '../../src/orberad_xr/static/input/actuator.js';
+import { TUNE } from '../../src/orberad_xr/static/tuning/tune.js';
 
 const fakePad = (log, hand) => ({
   hapticActuators: [

@@ -1,7 +1,7 @@
 // Alyx readiness and its one-time log line. Pure; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as R from '../../src/actl_xr/static/grab/ready.js';
+import * as R from '../../src/orberad_xr/static/grab/ready.js';
 
 const hand = (name, over = {}) => ({
   hand: name,

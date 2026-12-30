@@ -1,15 +1,15 @@
 // the agent hemisphere, flick detection, workspace slots, facing. No DOM; node:test.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as S from '../../src/actl_xr/static/fleet/space.js';
-import { groupRadius } from '../../src/actl_xr/static/fleet/layout.js';
+import * as S from '../../src/orberad_xr/static/fleet/space.js';
+import { groupRadius } from '../../src/orberad_xr/static/fleet/layout.js';
 import {
   facingYaw,
   facingPitch,
   facingQuat,
   smoothAngle,
-} from '../../src/actl_xr/static/math/geom.js';
-import { sceneModel, dropAction } from '../../src/actl_xr/static/fleet/model.js';
+} from '../../src/orberad_xr/static/math/geom.js';
+import { sceneModel, dropAction } from '../../src/orberad_xr/static/fleet/model.js';
 
 const near = (a, b, eps = 1e-3, msg = '') =>
   assert.ok(Math.abs(a - b) <= eps, `${msg} ${a} vs ${b}`);
@@ -346,7 +346,7 @@ test('a hand-placed group is free of the hemisphere: behind the head, above, any
 
 // both controllers raised, both grips: the world of groups yaws about the user with the line between the hands
 test('world turn: pointing up within 35 degrees; hands turned 90 = groups yawed 90 about the user, distances and heights kept', async () => {
-  const S = await import('../../src/actl_xr/static/fleet/space.js');
+  const S = await import('../../src/orberad_xr/static/fleet/space.js');
   const up = (deg) => [Math.sin((deg * Math.PI) / 180), Math.cos((deg * Math.PI) / 180), 0];
   assert.ok(
     S.pointingUp(up(0)) &&
@@ -398,7 +398,7 @@ test('world turn: pointing up within 35 degrees; hands turned 90 = groups yawed 
 // the floor correction composes once: offset space + the local fallback's world shift; a room is measured in the
 // offset space (its stored points stay valid within the session, never offset twice)
 test('floor plan: everything N m too high -> N moves the scene down N; local fallback adds -eye; clamped; zero = nothing', async () => {
-  const S = await import('../../src/actl_xr/static/fleet/space.js');
+  const S = await import('../../src/orberad_xr/static/fleet/space.js');
   const drawn = (plan, y) => y + plan.worldY + plan.spaceY;
   const a = S.floorPlan('local-floor', 0);
   assert.deepEqual(a, { spaceY: 0, worldY: 0, total: 0, offset: 0 });

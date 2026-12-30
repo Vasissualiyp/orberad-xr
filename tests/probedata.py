@@ -1,6 +1,6 @@
 """Made-up uploads of a headset: probe reports, movesets and pictures, all built here."""
 
-from actl_xr.movesets import MOVESET_NF
+from orberad_xr.movesets import MOVESET_NF
 
 PADS = ("pad-a", "pad-b")
 
