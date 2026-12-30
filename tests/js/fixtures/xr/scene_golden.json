@@ -1,0 +1,376 @@
+{
+ "input": {
+  "fleet": {
+   "hosts": [
+    {
+     "name": "box1",
+     "colour": 39
+    },
+    {
+     "name": "box2",
+     "colour": 213
+    }
+   ],
+   "cards": [
+    {
+     "host": "box1",
+     "kind": "claude",
+     "state": "dead",
+     "bucket": "Active",
+     "project_group": "g1",
+     "title": "Sort the sample list",
+     "main": true,
+     "sub": false,
+     "key": "dead",
+     "sid": "dead"
+    },
+    {
+     "host": "box1",
+     "kind": "claude",
+     "state": "working",
+     "bucket": "Active",
+     "project_group": "g1",
+     "title": "Sort the sample list",
+     "main": true,
+     "sub": true,
+     "key": "sub",
+     "sid": "sub"
+    },
+    {
+     "host": "box1",
+     "kind": "claude",
+     "state": "needs_permission",
+     "bucket": "Active",
+     "project_group": "g1",
+     "title": "Sort the sample list",
+     "main": true,
+     "sub": false,
+     "key": "a1",
+     "sid": "a1",
+     "name": "Alpha",
+     "state_since": "2026-01-01T00:00:00Z"
+    },
+    {
+     "host": "box2",
+     "kind": "claude",
+     "state": "working",
+     "bucket": "Active",
+     "project_group": "g1",
+     "title": "Sort the sample list",
+     "main": true,
+     "sub": false,
+     "key": "a2",
+     "sid": "a2",
+     "state_since": "2026-01-02T00:00:00Z"
+    },
+    {
+     "host": "box1",
+     "kind": "claude",
+     "state": "done",
+     "bucket": "Active",
+     "project_group": "g2",
+     "title": "Sort the sample list",
+     "main": true,
+     "sub": false,
+     "key": "a3",
+     "sid": "a3",
+     "state_since": "2026-01-03T00:00:00Z"
+    },
+    {
+     "host": "box1",
+     "kind": "claude",
+     "state": "idle",
+     "bucket": "Active",
+     "project_group": null,
+     "title": "Sort the sample list",
+     "main": true,
+     "sub": false,
+     "key": "u1",
+     "sid": "u1",
+     "state_since": "2026-01-04T00:00:00Z"
+    }
+   ]
+  },
+  "groupsView": {
+   "groups": [
+    {
+     "id": "g2",
+     "name": "Second",
+     "colour": 39,
+     "order": 2
+    },
+    {
+     "id": "g1",
+     "name": "First",
+     "colour_hex": "#112233",
+     "order": 1
+    }
+   ],
+   "projects": {
+    "items": [
+     {
+      "id": "p1",
+      "name": "Proj",
+      "group": "g1",
+      "members": [
+       "box2/a2",
+       "box1/a1"
+      ],
+      "master": "box2/a2"
+     }
+    ]
+   }
+  },
+  "layout": {
+   "groups": {
+    "g1": {
+     "pos": [
+      0,
+      2,
+      -3
+     ],
+     "rot": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "space": "local-floor"
+    }
+   },
+   "agents": {
+    "box1/a3": {
+     "gid": "g1",
+     "off": [
+      0,
+      0,
+      0
+     ]
+    },
+    "box1/a1": {
+     "gid": "g1",
+     "off": [
+      0.2,
+      0.1,
+      -0.3
+     ]
+    }
+   }
+  },
+  "colours": {
+   "39": "#ff0000",
+   "213": "#00ff00"
+  },
+  "focusGid": "g1",
+  "hoverId": "box2/a2"
+ },
+ "output": {
+  "groups": [
+   {
+    "id": "g1",
+    "name": "First",
+    "colour": "#112233",
+    "place": {
+     "pos": [
+      0,
+      2,
+      -3
+     ],
+     "rot": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "space": "local-floor"
+    },
+    "r": 0.403,
+    "scale": 1,
+    "count": 2,
+    "needs": 1,
+    "more": false,
+    "loose": false,
+    "focus": true,
+    "bead": false
+   },
+   {
+    "id": "g2",
+    "name": "Second",
+    "colour": "#ff0000",
+    "place": {
+     "pos": [
+      -1.1969,
+      1.5766,
+      -1.8522
+     ],
+     "rot": [
+      0,
+      0.28293349953170693,
+      0,
+      0.9591395283496252
+     ],
+     "space": "local-floor"
+    },
+    "r": 0.2,
+    "scale": 1,
+    "count": 1,
+    "needs": 0,
+    "more": false,
+    "loose": false,
+    "focus": false,
+    "bead": false
+   },
+   {
+    "id": "_ungrouped",
+    "name": "Ungrouped",
+    "colour": "#6b7280",
+    "place": {
+     "pos": [
+      0.1615,
+      2.648,
+      -1.9146
+     ],
+     "rot": [
+      0,
+      -0.04206389154074649,
+      0,
+      0.9991149228334287
+     ],
+     "space": "local-floor"
+    },
+    "r": 0.17,
+    "scale": 1,
+    "count": 1,
+    "needs": 0,
+    "more": false,
+    "loose": true,
+    "focus": false,
+    "bead": false
+   }
+  ],
+  "projects": [
+   {
+    "id": "p1",
+    "gid": "g1",
+    "name": "Proj",
+    "pos": [
+     0,
+     2,
+     -3
+    ],
+    "layer": 2,
+    "members": [
+     "box2/a2",
+     "box1/a1"
+    ],
+    "master": "box2/a2",
+    "ring": 0.2531,
+    "collapsed": false,
+    "folded": 0,
+    "foldedNeeds": 0
+   }
+  ],
+  "agents": [
+   {
+    "id": "box1/a1",
+    "sid": "a1",
+    "name": "Alpha",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#ff0000",
+    "state": "needs_permission",
+    "bucket": "Active",
+    "gid": "g1",
+    "pid": "p1",
+    "master": false,
+    "shape": "orb",
+    "layer": 2,
+    "pos": [
+     0.2,
+     2.1,
+     -3.3
+    ],
+    "r": 0.05,
+    "title": "Sort the sample list",
+    "needs": true
+   },
+   {
+    "id": "box1/a3",
+    "sid": "a3",
+    "name": "a3",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#ff0000",
+    "state": "done",
+    "bucket": "Active",
+    "gid": "g2",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 2,
+    "pos": [
+     -1.1969,
+     1.5766,
+     -1.8522
+    ],
+    "r": 0.05,
+    "title": "Sort the sample list",
+    "needs": false
+   },
+   {
+    "id": "box1/u1",
+    "sid": "u1",
+    "name": "u1",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#ff0000",
+    "state": "idle",
+    "bucket": "Active",
+    "gid": "_ungrouped",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 2,
+    "pos": [
+     0.1615,
+     2.648,
+     -1.9146
+    ],
+    "r": 0.05,
+    "title": "Sort the sample list",
+    "needs": false
+   },
+   {
+    "id": "box2/a2",
+    "sid": "a2",
+    "name": "a2",
+    "kind": "claude",
+    "host": "box2",
+    "hostColour": "#00ff00",
+    "state": "working",
+    "bucket": "Active",
+    "gid": "g1",
+    "pid": "p1",
+    "master": true,
+    "shape": "octa",
+    "layer": 2,
+    "pos": [
+     0,
+     2,
+     -3
+    ],
+    "r": 0.075,
+    "title": "Sort the sample list",
+    "needs": false
+   }
+  ],
+  "overflow": {
+   "groups": 0,
+   "agents": 0
+  },
+  "side": {
+   "yaw": 0,
+   "pitch": 0
+  }
+ }
+}

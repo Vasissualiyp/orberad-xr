@@ -1,0 +1,761 @@
+{
+ "input": {
+  "fleet": {
+   "hosts": [
+    {
+     "name": "box1",
+     "colour": 39
+    }
+   ],
+   "cards": [
+    {
+     "host": "box1",
+     "key": "a1",
+     "sid": "a1",
+     "kind": "claude",
+     "state": "working",
+     "state_since": "2026-01-01T00:00:00Z",
+     "project_group": "g1",
+     "title": "Sample task a1",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "a2",
+     "sid": "a2",
+     "kind": "claude",
+     "state": "idle",
+     "state_since": "2026-01-01T00:01:00Z",
+     "project_group": "g1",
+     "title": "Sample task a2",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "a3",
+     "sid": "a3",
+     "kind": "claude",
+     "state": "needs_permission",
+     "state_since": "2026-01-01T00:02:00Z",
+     "project_group": "g1",
+     "title": "Sample task a3",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "a4",
+     "sid": "a4",
+     "kind": "claude",
+     "state": "done",
+     "state_since": "2026-01-01T00:03:00Z",
+     "project_group": "g1",
+     "title": "Sample task a4",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "a5",
+     "sid": "a5",
+     "kind": "claude",
+     "state": "waiting_input",
+     "state_since": "2026-01-01T00:04:00Z",
+     "project_group": "g1",
+     "title": "Sample task a5",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "b1",
+     "sid": "b1",
+     "kind": "claude",
+     "state": "working",
+     "state_since": "2026-01-01T00:00:00Z",
+     "project_group": "g2",
+     "title": "Sample task b1",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "b2",
+     "sid": "b2",
+     "kind": "claude",
+     "state": "idle",
+     "state_since": "2026-01-01T00:01:00Z",
+     "project_group": "g2",
+     "title": "Sample task b2",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "c1",
+     "sid": "c1",
+     "kind": "claude",
+     "state": "working",
+     "state_since": "2026-01-01T00:00:00Z",
+     "project_group": "g3",
+     "title": "Sample task c1",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "c2",
+     "sid": "c2",
+     "kind": "claude",
+     "state": "idle",
+     "state_since": "2026-01-01T00:01:00Z",
+     "project_group": "g3",
+     "title": "Sample task c2",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "c3",
+     "sid": "c3",
+     "kind": "claude",
+     "state": "needs_permission",
+     "state_since": "2026-01-01T00:02:00Z",
+     "project_group": "g3",
+     "title": "Sample task c3",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "c4",
+     "sid": "c4",
+     "kind": "claude",
+     "state": "done",
+     "state_since": "2026-01-01T00:03:00Z",
+     "project_group": "g3",
+     "title": "Sample task c4",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "c5",
+     "sid": "c5",
+     "kind": "claude",
+     "state": "waiting_input",
+     "state_since": "2026-01-01T00:04:00Z",
+     "project_group": "g3",
+     "title": "Sample task c5",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "c6",
+     "sid": "c6",
+     "kind": "claude",
+     "state": "working",
+     "state_since": "2026-01-01T00:05:00Z",
+     "project_group": "g3",
+     "title": "Sample task c6",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "c7",
+     "sid": "c7",
+     "kind": "claude",
+     "state": "idle",
+     "state_since": "2026-01-01T00:06:00Z",
+     "project_group": "g3",
+     "title": "Sample task c7",
+     "main": true,
+     "sub": false
+    },
+    {
+     "host": "box1",
+     "key": "c8",
+     "sid": "c8",
+     "kind": "claude",
+     "state": "needs_permission",
+     "state_since": "2026-01-01T00:07:00Z",
+     "project_group": "g3",
+     "title": "Sample task c8",
+     "main": true,
+     "sub": false
+    }
+   ]
+  },
+  "groupsView": {
+   "groups": [
+    {
+     "id": "g1",
+     "name": "Group 1",
+     "colour": 39,
+     "order": 1
+    },
+    {
+     "id": "g2",
+     "name": "Group 2",
+     "colour": 39,
+     "order": 2
+    },
+    {
+     "id": "g3",
+     "name": "Group 3",
+     "colour": 39,
+     "order": 3
+    },
+    {
+     "id": "g4",
+     "name": "Group 4",
+     "colour": 39,
+     "order": 4
+    }
+   ],
+   "projects": {
+    "items": [
+     {
+      "id": "p1",
+      "name": "Sample",
+      "group": "g1",
+      "members": [
+       "box1/a1",
+       "box1/a2",
+       "box1/a3"
+      ],
+      "master": "box1/a1"
+     }
+    ]
+   }
+  },
+  "layout": {
+   "groups": {
+    "g2": {
+     "pos": [
+      1,
+      1.5,
+      -2
+     ],
+     "rot": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "space": "local-floor"
+    }
+   },
+   "agents": {
+    "box1/b1": {
+     "gid": "g2",
+     "off": [
+      0.1,
+      0.05,
+      -0.1
+     ]
+    }
+   }
+  },
+  "colours": {
+   "39": "#3b82f6"
+  },
+  "opts": {
+   "focusGid": "g3"
+  }
+ },
+ "output": {
+  "groups": [
+   {
+    "id": "g1",
+    "name": "Group 1",
+    "colour": "#3b82f6",
+    "place": {
+     "pos": [
+      0.7364,
+      2.3225,
+      -2.3046
+     ],
+     "rot": [
+      0,
+      -0.15402486880777472,
+      0,
+      0.9880669713074857
+     ],
+     "space": "local-floor"
+    },
+    "r": 0.42,
+    "scale": 1,
+    "count": 5,
+    "needs": 2,
+    "more": false,
+    "loose": false,
+    "focus": false,
+    "bead": false
+   },
+   {
+    "id": "g2",
+    "name": "Group 2",
+    "colour": "#3b82f6",
+    "place": {
+     "pos": [
+      1,
+      1.5,
+      -2
+     ],
+     "rot": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "space": "local-floor"
+    },
+    "r": 0.31,
+    "scale": 1,
+    "count": 2,
+    "needs": 0,
+    "more": false,
+    "loose": false,
+    "focus": false,
+    "bead": false
+   },
+   {
+    "id": "g3",
+    "name": "Group 3",
+    "colour": "#3b82f6",
+    "place": {
+     "pos": [
+      -0.2365,
+      2.809,
+      -2.216
+     ],
+     "rot": [
+      0,
+      0.05313565411102331,
+      0,
+      0.9985873032750785
+     ],
+     "space": "local-floor"
+    },
+    "r": 0.6383,
+    "scale": 1,
+    "count": 8,
+    "needs": 3,
+    "more": false,
+    "loose": false,
+    "focus": true,
+    "bead": false
+   },
+   {
+    "id": "g4",
+    "name": "Group 4",
+    "colour": "#3b82f6",
+    "place": {
+     "pos": [
+      1.2541,
+      1.4851,
+      -1.5537
+     ],
+     "rot": [
+      0,
+      -0.33306169518043743,
+      0,
+      0.9429050361534471
+     ],
+     "space": "local-floor"
+    },
+    "r": 0.09,
+    "scale": 1,
+    "count": 0,
+    "needs": 0,
+    "more": false,
+    "loose": false,
+    "focus": false,
+    "bead": true
+   }
+  ],
+  "projects": [
+   {
+    "id": "p1",
+    "gid": "g1",
+    "name": "Sample",
+    "pos": [
+     0.7356,
+     2.3903,
+     -2.302
+    ],
+    "layer": 1,
+    "members": [
+     "box1/a1",
+     "box1/a2",
+     "box1/a3"
+    ],
+    "master": "box1/a1",
+    "ring": 0.2531,
+    "collapsed": false,
+    "folded": 0,
+    "foldedNeeds": 0
+   }
+  ],
+  "agents": [
+   {
+    "id": "box1/a1",
+    "sid": "a1",
+    "name": "a1",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "working",
+    "bucket": null,
+    "gid": "g1",
+    "pid": "p1",
+    "master": true,
+    "shape": "octa",
+    "layer": 1,
+    "pos": [
+     0.7356,
+     2.3903,
+     -2.302
+    ],
+    "r": 0.075,
+    "title": "Sample task a1",
+    "needs": false
+   },
+   {
+    "id": "box1/a2",
+    "sid": "a2",
+    "name": "a2",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "idle",
+    "bucket": null,
+    "gid": "g1",
+    "pid": "p1",
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     0.4945,
+     2.3903,
+     -2.379
+    ],
+    "r": 0.05,
+    "title": "Sample task a2",
+    "needs": false
+   },
+   {
+    "id": "box1/a3",
+    "sid": "a3",
+    "name": "a3",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "needs_permission",
+    "bucket": null,
+    "gid": "g1",
+    "pid": "p1",
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     0.9767,
+     2.3903,
+     -2.225
+    ],
+    "r": 0.05,
+    "title": "Sample task a3",
+    "needs": true
+   },
+   {
+    "id": "box1/a4",
+    "sid": "a4",
+    "name": "a4",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "done",
+    "bucket": null,
+    "gid": "g1",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     0.6813,
+     2.2886,
+     -2.325
+    ],
+    "r": 0.05,
+    "title": "Sample task a4",
+    "needs": false
+   },
+   {
+    "id": "box1/a5",
+    "sid": "a5",
+    "name": "a5",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "waiting_input",
+    "bucket": null,
+    "gid": "g1",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     0.7915,
+     2.2886,
+     -2.2842
+    ],
+    "r": 0.05,
+    "title": "Sample task a5",
+    "needs": true
+   },
+   {
+    "id": "box1/b1",
+    "sid": "b1",
+    "name": "b1",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "working",
+    "bucket": null,
+    "gid": "g2",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     1.1,
+     1.55,
+     -2.1
+    ],
+    "r": 0.05,
+    "title": "Sample task b1",
+    "needs": false
+   },
+   {
+    "id": "box1/b2",
+    "sid": "b2",
+    "name": "b2",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "idle",
+    "bucket": null,
+    "gid": "g2",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     1.1426,
+     1.5,
+     -2.0057
+    ],
+    "r": 0.05,
+    "title": "Sample task b2",
+    "needs": false
+   },
+   {
+    "id": "box1/c1",
+    "sid": "c1",
+    "name": "c1",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "working",
+    "bucket": null,
+    "gid": "g3",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     -0.0081,
+     3.2242,
+     -2.2404
+    ],
+    "r": 0.05,
+    "title": "Sample task c1",
+    "needs": false
+   },
+   {
+    "id": "box1/c2",
+    "sid": "c2",
+    "name": "c2",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "idle",
+    "bucket": null,
+    "gid": "g3",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     -0.4922,
+     3.1056,
+     -2.0378
+    ],
+    "r": 0.05,
+    "title": "Sample task c2",
+    "needs": false
+   },
+   {
+    "id": "box1/c3",
+    "sid": "c3",
+    "name": "c3",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "needs_permission",
+    "bucket": null,
+    "gid": "g3",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     -0.2261,
+     2.987,
+     -2.4815
+    ],
+    "r": 0.05,
+    "title": "Sample task c3",
+    "needs": true
+   },
+   {
+    "id": "box1/c4",
+    "sid": "c4",
+    "name": "c4",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "done",
+    "bucket": null,
+    "gid": "g3",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     0.0722,
+     2.8683,
+     -2.0235
+    ],
+    "r": 0.05,
+    "title": "Sample task c4",
+    "needs": false
+   },
+   {
+    "id": "box1/c5",
+    "sid": "c5",
+    "name": "c5",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "waiting_input",
+    "bucket": null,
+    "gid": "g3",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     -0.7027,
+     2.7497,
+     -2.2157
+    ],
+    "r": 0.05,
+    "title": "Sample task c5",
+    "needs": true
+   },
+   {
+    "id": "box1/c6",
+    "sid": "c6",
+    "name": "c6",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "working",
+    "bucket": null,
+    "gid": "g3",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     0.1176,
+     2.631,
+     -2.3963
+    ],
+    "r": 0.05,
+    "title": "Sample task c6",
+    "needs": false
+   },
+   {
+    "id": "box1/c7",
+    "sid": "c7",
+    "name": "c7",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "idle",
+    "bucket": null,
+    "gid": "g3",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     -0.3094,
+     2.5124,
+     -1.9924
+    ],
+    "r": 0.05,
+    "title": "Sample task c7",
+    "needs": false
+   },
+   {
+    "id": "box1/c8",
+    "sid": "c8",
+    "name": "c8",
+    "kind": "claude",
+    "host": "box1",
+    "hostColour": "#3b82f6",
+    "state": "needs_permission",
+    "bucket": null,
+    "gid": "g3",
+    "pid": null,
+    "master": false,
+    "shape": "orb",
+    "layer": 1,
+    "pos": [
+     -0.3548,
+     2.3938,
+     -2.3264
+    ],
+    "r": 0.05,
+    "title": "Sample task c8",
+    "needs": true
+   }
+  ],
+  "overflow": {
+   "groups": 0,
+   "agents": 0
+  },
+  "side": {
+   "yaw": 0,
+   "pitch": 0
+  }
+ }
+}

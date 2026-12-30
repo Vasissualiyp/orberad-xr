@@ -1,0 +1,23 @@
+manifest = 1
+id = "xr"
+name = "Headset"
+version = "0.1.0"
+description = "The fleet as a WebXR space: groups, agents, chats and rooms in a headset."
+license = "AGPL-3.0-or-later"
+
+[requires]
+core = ">=1.13,<2"
+
+[optional]
+
+[python]
+dependencies = []
+
+[uses]
+
+[system]
+commands = []
+services = []
+
+[entry]
+python = "actl_xr:contributor"

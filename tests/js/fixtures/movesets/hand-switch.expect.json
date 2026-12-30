@@ -1,0 +1,297 @@
+{
+ "about": "source renewals in swapped slots, pure hands and handedness 'none' never move the pill to the right",
+ "mock": {
+  "ar": false,
+  "live": true,
+  "vr": true,
+  "xr": true
+ },
+ "quirks": {
+  "handSources": [
+   true,
+   true
+  ],
+  "renew": [
+   [
+    2000,
+    {
+     "swap": true
+    },
+    1500
+   ]
+  ],
+  "handMode": [
+   [
+    6000,
+    1500
+   ]
+  ],
+  "none": [
+   [
+    9000,
+    0,
+    1500
+   ]
+  ]
+ },
+ "setup": [
+  "window.__xr.press('xr-menu', 'hide')"
+ ],
+ "checks": [
+  {
+   "at": "t-1",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-2",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-3",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-4",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-4",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-5",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-5",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-6",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-6",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-7",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-8",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-9",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-10",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-11",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-12",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-13",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-14",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-15",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-15",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-16",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-16",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-17",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-17",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-18",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-19",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-20",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-21",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-22",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-23",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-24",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-25",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-26",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-27",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-28",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-28",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-29",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-29",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-30",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-30",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-31",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-32",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-33",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-34",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-35",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-36",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-37",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-38",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-39",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-39",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  },
+  {
+   "at": "t-40",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[1]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) > 0.15; })()",
+   "want": true
+  },
+  {
+   "at": "t-40",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return false; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.1; })()",
+   "want": true
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+html, body { margin: 0; min-height: 100%; background: #0b0e14; color: #e6e9ef; font: 15px/1.45 system-ui, "Noto Sans", sans-serif; }
+#xr-start { max-width: 760px; margin: 0 auto; padding: 24px 18px 48px; }
+h1 { font-size: 24px; margin: 8px 0 18px; }
+table { border-collapse: collapse; width: 100%; margin: 0 0 18px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #222938; }
+th { color: #8b93a3; font-weight: 600; }
+td { font-variant-numeric: tabular-nums; }
+#xr-layouts { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 18px; }
+#xr-layouts label { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 0 10px; border: 1px solid #2a3345; border-radius: 10px; background: #121722; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+button, .row a { min-height: 48px; padding: 0 18px; border-radius: 10px; border: 1px solid #35425a; background: #182031; color: #e6e9ef; font: inherit; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; cursor: pointer; }
+button:hover:not(:disabled), .row a:hover { background: #21304a; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button[aria-pressed="true"] { border-color: #4aa3ff; background: #1d3558; }
+#xr-msg { color: #f5b454; min-height: 1.4em; }
+#xr-msg.closed { color: #e9ecf3; font-size: 18px; font-weight: 650; padding: 12px 14px; border: 1px solid rgba(150, 165, 200, .24); border-radius: 12px; background: #151922; }
+#xr-build { color: #8f98ab; font: 12px ui-monospace, monospace; margin-top: 18px; }
+#xr-canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; background: #0b0e14; touch-action: none; }
+#xr-canvas[hidden] { display: none; }
+body.xr-preview #xr-start { display: none; }
+#xr-hint { display: none; position: fixed; left: 12px; bottom: 12px; z-index: 5; padding: 6px 10px; border-radius: 8px; background: rgba(11, 14, 20, .72); color: #9aa4b5; font-size: 12px; pointer-events: none; }
+body.xr-preview #xr-hint { display: block; }
+#xr-diag { margin: 18px 0 0; border: 1px solid #222938; border-radius: 10px; padding: 6px 12px; background: #0f131c; }
+#xr-diag summary { cursor: pointer; font-weight: 600; min-height: 32px; display: flex; align-items: center; }
+#xr-diag pre { margin: 6px 0; max-height: 260px; overflow: auto; font: 12px/1.35 ui-monospace, monospace; color: #b4bccb; white-space: pre-wrap; }
+/* the preview's stand-in for an AR camera (?camera=1): the transparent canvas over a bright room, as a compositor sees it */
+body.xr-fakecam #xr-canvas { background: linear-gradient(180deg, #dfe8f2 0 38%, #c9b48f 38% 41%, #b79a6c 41% 100%), #d8d0c0; }
+
+#xr-rooms { margin: 0 0 18px; }
+#xr-rooms h2 { font-size: 16px; margin: 0 0 8px; color: #8b93a3; }
+.xr-room-list { display: grid; gap: 6px; margin: 0 0 10px; }
+.xr-room-item { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.xr-room-row { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 10px; border: 1px solid #2a3345; border-radius: 10px; background: #121722; flex: 1 1 280px; }
+.xr-room-new-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 10px; }
+.xr-room-new-form[hidden] { display: none; }
+.xr-room-new-form input { min-height: 40px; padding: 0 10px; border-radius: 10px; border: 1px solid #35425a; background: #0f131c; color: #e6e9ef; font: inherit; }
+.xr-room-msg { color: #f5b454; }
+#xr-rooms button { min-height: 40px; padding: 0 12px; margin: 0 8px 8px 0; }

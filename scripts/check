@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+# scripts/check [fast|lint|unit|js|e2e|full] [pytest args for unit and e2e]
+#   fast (default)  lint and unit
+#   lint            ruff format and check, size limits, eslint, prettier
+#   unit            pytest without a browser
+#   js              node --test of the browser logic
+#   e2e             browser tests, one slot of a pool shared with agentctl-core (ACTL_E2E_SLOTS, default 1)
+#   full            lint, unit, js, e2e
+# The interpreter (PYTHON, else .venv/bin/python, else python3) must be able to import agentctl_core.
+# eslint and prettier come from the node_modules of the core checkout named by ACTL_CORE.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+check_tmp=$(mktemp -d /tmp/actl-ck.XXXXXX)   # short: Unix socket paths have a length limit
+cleanup() {
+  if [[ "$check_tmp" == /tmp/actl-ck.* && -d "$check_tmp" && ! -L "$check_tmp" ]]; then
+    rm -rf -- "$check_tmp"
+  fi
+}
+trap 'rc=$?; cleanup; exit $rc' EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+export TMPDIR=$check_tmp NODE_COMPILE_CACHE=$check_tmp/node PYTHONDONTWRITEBYTECODE=1
+
+PY=${PYTHON:-}
+if [[ -z "$PY" ]]; then
+  if [[ -x .venv/bin/python ]]; then PY=.venv/bin/python; else PY=python3; fi
+fi
+
+pytest_run() { "$PY" -m pytest -q -p no:cacheprovider "$@"; }
+
+lint() {
+  : "${ACTL_CORE:?set ACTL_CORE to a checkout of agentctl-core with node_modules}"
+  "$PY" -m ruff format --no-cache --check .
+  "$PY" -m ruff check --no-cache .
+  "$PY" scripts/size_check.py
+  node "$ACTL_CORE/node_modules/eslint/bin/eslint.js" .
+  node "$ACTL_CORE/node_modules/prettier/bin/prettier.cjs" --check --log-level warn .
+}
+
+unit() { pytest_run -m "not e2e" "$@"; }
+
+js() {
+  local files=(tests/js/*.test.mjs)
+  if [[ ! -e "${files[0]}" ]]; then
+    echo "check: no test file in tests/js" >&2
+    return 1
+  fi
+  node --test "${files[@]}"
+}
+
+e2e() {
+  if [[ -z "${PLAYWRIGHT_BROWSERS_PATH:-}" ]]; then
+    echo "check: PLAYWRIGHT_BROWSERS_PATH is unset; run inside 'nix develop' of agentctl-core" >&2
+  fi
+  local n=${ACTL_E2E_SLOTS:-1} dir="${XDG_RUNTIME_DIR:-/tmp}/actl-e2e-slots-$(id -u)" i fd
+  mkdir -p "$dir"
+  chmod 700 "$dir"
+  for ((i = 0; i < n; i++)); do
+    exec {fd}>"$dir/slot.$i"
+    if flock -n "$fd"; then
+      ACTL_E2E_SLOT=$i pytest_run -m e2e "$@"
+      return
+    fi
+    exec {fd}>&-
+  done
+  echo "check: all $n browser slots are busy, waiting (at most 30 min)..." >&2
+  exec {fd}>"$dir/slot.0"
+  flock -w 1800 "$fd" || { echo "check: no browser slot became free" >&2; return 1; }
+  ACTL_E2E_SLOT=0 pytest_run -m e2e "$@"
+}
+
+mode=${1:-fast}
+shift || true
+case "$mode" in
+  fast) lint; unit "$@" ;;
+  lint) lint ;;
+  unit) unit "$@" ;;
+  js) js ;;
+  e2e) e2e "$@" ;;
+  full) lint; unit; js; e2e ;;
+  *) echo "usage: scripts/check [fast|lint|unit|js|e2e|full]" >&2; exit 2 ;;
+esac
+echo "check $mode: ok"

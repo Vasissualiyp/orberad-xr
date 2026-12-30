@@ -1,0 +1,35 @@
+{
+  "box1/claude-0a1b2c3d4e": {
+    "cwd": "/home/alice/demo",
+    "host": "box1",
+    "project": "demo",
+    "state": "needs_permission",
+    "now": "Waiting for a permission",
+    "blocked_on": {
+      "type": "permission",
+      "text": "Bash: rm -rf dist/ (allow?)",
+      "expect_since": "2026-01-15T10:00:00Z",
+      "options": [
+        {
+          "n": 1,
+          "label": "Yes"
+        },
+        {
+          "n": 2,
+          "label": "Yes, and do not ask again"
+        },
+        {
+          "n": 3,
+          "label": "No"
+        }
+      ]
+    }
+  },
+  "box2/claude-1b2c3d4e5f": {
+    "cwd": "/home/alice/demo",
+    "host": "box2",
+    "project": "demo",
+    "state": "working",
+    "now": "Running the tests"
+  }
+}

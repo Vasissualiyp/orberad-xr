@@ -1,0 +1,23 @@
+node_modules/
+.venv*/
+package-lock.json
+*.md
+*.py
+*.toml
+*.lock
+src/actl_xr/static/vendor/
+test-results/
+tests/js/fixtures/xrglyphs.json
+tests/js/fixtures/core/shapes.json
+# the old stylesheet, kept as it was
+src/actl_xr/static/xr.css
+# written by tests/js/gen/*.mjs
+tests/js/fixtures/layout.json
+tests/js/fixtures/tables.mjs
+tests/js/fixtures/xr/scene_golden.json
+# the headset mock and the moveset replay of the browser tests, kept as they were
+tests/e2e/xrmock.js
+tests/e2e/xrroommock.js
+tests/e2e/xrreplay.js
+# written by tests/js/gen/movesets.mjs
+tests/js/fixtures/movesets/

@@ -1,0 +1,187 @@
+{
+ "about": "the Exit pill is never hidden and rides a moving wrist",
+ "mock": {
+  "ar": false,
+  "live": true,
+  "vr": true,
+  "xr": true
+ },
+ "quirks": {
+  "handSources": [
+   true,
+   true
+  ],
+  "none": [
+   [
+    3000,
+    0,
+    1500
+   ]
+  ]
+ },
+ "setup": [
+  "window.__xr.press('xr-menu', 'hide')"
+ ],
+ "checks": [
+  {
+   "at": "wrist-1",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-1",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-2",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-2",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-3",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-3",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-4",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-4",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-5",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-5",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-6",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-6",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-7",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-7",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-8",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-8",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-9",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-9",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-10",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-10",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-11",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-11",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-12",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-12",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-13",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-13",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-14",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-14",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-15",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-15",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  },
+  {
+   "at": "wrist-16",
+   "js": "!!((window.__xr.wrist() || {}).visible)",
+   "want": true
+  },
+  {
+   "at": "wrist-16",
+   "js": "(() => { const w = window.__xr.wrist(), p = (window.__xrmockPoses || [])[0]; if (!w || !w.visible) return false; if (!p) return true; return Math.hypot(w.pos[0] - p[12], w.pos[1] - 0.06 - p[13], w.pos[2] - p[14]) < 0.2; })()",
+   "want": true
+  }
+ ]
+}

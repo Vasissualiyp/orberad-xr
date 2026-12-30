@@ -1,0 +1,55 @@
+{
+ "about": "a single short click of either stick toggles the menu; a pushed or a long one does not",
+ "mock": {
+  "ar": false,
+  "live": true,
+  "vr": true,
+  "xr": true
+ },
+ "quirks": {
+  "handSources": [
+   true,
+   true
+  ]
+ },
+ "setup": [
+  "window.__xr.menu().hide()"
+ ],
+ "checks": [
+  {
+   "at": "left-click",
+   "js": "window.__xr.menu().hidden",
+   "want": true
+  },
+  {
+   "at": "after-left",
+   "js": "!window.__xr.menu().hidden",
+   "want": true
+  },
+  {
+   "at": "after-right",
+   "js": "window.__xr.menu().hidden",
+   "want": true
+  },
+  {
+   "at": "after-pushed",
+   "js": "window.__xr.menu().hidden",
+   "want": true
+  },
+  {
+   "at": "after-hold",
+   "js": "window.__xr.menu().hidden",
+   "want": true
+  },
+  {
+   "at": "after-hold",
+   "js": "window.__xr.log(300).some(l => l.includes('recenter'))",
+   "want": true
+  },
+  {
+   "at": "after-hold",
+   "js": "window.__xr.log(300).filter(l => l.includes('menu (one stick click')).length",
+   "want": 2
+  }
+ ]
+}
